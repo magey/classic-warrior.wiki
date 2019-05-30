@@ -9,6 +9,7 @@ Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
 * Critical Strike chance is reduced by **1%** per each additional level the target has over the player. (So if you have a **4%** chance to crit an at-level target, you have a **1%** chance to crit a +3-level target.)
 
 ## Work-in-progress results of our tests
+Note: these numbers are our current estimates and should be taken with a grain of salt; they can change when we get more data.
 ### Glancing blows
 ΔLevel|Chance to occur|Damage penalty
 :---:|:---:|:---:
