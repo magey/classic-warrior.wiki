@@ -27,3 +27,123 @@ Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
 12|N/A|N/A
 11|N/A|N/A
 10|15%|2%
+
+## Test breakdown
+### Equal level target (n=5001)
+
+Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
+:---:|:---:|:---:|:---:|:---:|:---:|:---:
+Vilius#7683 (20)|Warrior|100/100|4.49%|Zhevra Courser (20)|3988|[link](https://github.com/magey/classic-warrior/files/3221104/Vilius_weapon_skill_dagger_20v20.txt)
+dmzor#3092 (30)|Paladin|150/150|3.88%|Highland Strider (30)|1013|[link](https://github.com/magey/classic-warrior/files/3234451/dmzor_150_weapon_skill_30v30.txt)
+
+**Zhevra Courser**
+* Crit: **4.39% ±0.65%** (175)
+* Miss: **5.49% ±0.72%** (219)
+* Parry: **5.12% ±0.70%** (204)
+* Dodge: **5.29% ±0.71%** (211)
+* Block: **4.59% ±0.66%** (183)
+* Glancing: **9.93% ±0.95%** (396)
+* Glance Reduction: **~3.97%**
+
+**Highland Strider**
+* Hit: **64.66% ±3.00%** (655)
+* Crit: **4.34% ±1.28%** (44)
+* Miss: **5.23% ±1.40%** (53)
+* Parry: **4.94% ±1.36%** (50)
+* Dodge: **5.33% ±1.41%** (54)
+* Block: **6.02% ±1.49%** (61)
+* Glancing: **9.48% ±1.84%** (96)
+* Glance Reduction: **~4.24%**
+
+**Totals (4.37% crit chance)**
+* Hit: **65.09% ±1.35%** (3255)
+* Crit: **4.38% ±0.58%** (219)
+* Miss: **5.44% ±0.64%** (272)
+* Parry: **5.08% ±0.62%** (254)
+* Dodge: **5.30% ±0.63%** (265)
+* Block: **4.88% ±0.61%** (244)
+* Glancing: **9.84% ±0.84%** (492)
+* Glance Reduction: **~4.08%**
+
+### Target at +3 levels (n=4567)
+Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
+:---:|:---:|:---:|:---:|:---:|:---:|:---:
+Vilius#7683 (20)|Warrior|100/100|4.49%|Antlered Courser (23)|1487|[link](https://github.com/magey/classic-warrior/files/3221105/Vilius_weapon_skill_dagger_20v23.txt)
+Towneh#2626 (30)|Warrior|150/150|4.14%|Giant Yeti (33)|1900|[link](https://github.com/magey/classic-warrior/files/3225208/Towneh_weapon_skill_dagger_30v33.txt)
+dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Yeti (33)|1180|[link](https://github.com/magey/classic-warrior/files/3234430/dmzor_150_weapon_skill_30v33.txt)
+
+**Antlered Courser**
+* Hit: **25.69% ±2.27%** (382)
+* Crit: **1.34% ±0.60%** (20)
+* Miss: **7.80% ±1.39%** (116)
+* Parry: **13.85% ±1.79%** (206)
+* Dodge: **6.39% ±1.27%** (95)
+* Block: **4.51% ±1.08%** (67)
+* Glancing: **40.42% ±2.55%** (601)
+* Glance Reduction: **~35.42%**
+
+**Giant Yeti**
+* Hit: **26.26% ±2.02%** (499)
+* Crit: **2.16% ±0.67%** (41)
+* Miss: **8.89% ±1.31%** (169)
+* Parry: **13.42% ±1.56%** (255)
+* Dodge: **7.00% ±1.17%** (133)
+* Block: **4.53% ±0.95%** (86)
+* Glancing: **37.74% ±2.22%** (717)
+* Glance Reduction: **~35.24%**
+
+**Mountain Yeti**
+* Hit: **25.42% ±2.54%** (300)
+* Crit: **0.42% ±0.38%** (5)
+* Miss: **8.22% ±1.60%** (97)
+* Parry: **14.58% ±2.05%** (172)
+* Dodge: **5.93% ±1.38%** (70)
+* Block: **5.34% ±1.31%** (63)
+* Glancing: **40.08% ±2.85%** (473)
+* Glance Reduction: **~35.20%**
+
+**Totals (4.19% crit chance)**
+* Hit: **25.86% ±1.30%** (1181)
+* Crit: **1.45% ±0.35%** (66)
+* Miss: **8.36% ±0.82%** (382)
+* Parry: **13.86% ±1.02%** (633)
+* Dodge: **6.53% ±0.73%** (298)
+* Block: **4.73% ±0.63%** (216)
+* Glancing: **39.22% ±1.44%** (1791)
+* Glance Reduction: **~34.97%**
+
+### Target at +3 levels, +5 weapon skill (n=2810)
+Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
+:---:|:---:|:---:|:---:|:---:|:---:|:---:
+Vilius#7683 (20)|Warrior|105/105|4.69%|Antlered Courser (23)|1488|[link](https://github.com/magey/classic-warrior/files/3221106/Vilius_weapon_skill_axe_20v23.txt)
+Towneh#2626 (30)|Warrior|155/155|4.34%|Giant Yeti (33)|1322|[link](https://github.com/magey/classic-warrior/files/3230257/Towneh_weapon_skill_axe_30vs33.txt)
+
+**Antlered Courser**
+* Hit: **26.95% ±2.30%** (401)
+* Crit: **1.75% ±0.68%** (26)
+* Miss: **6.18% ±1.25%** (92)
+* Parry: **14.18% ±1.81%** (211)
+* Dodge: **5.91% ±1.22%** (88)
+* Block: **5.38% ±1.17%** (80)
+* Glancing: **39.65% ±2.54%** (590)
+* Glance Reduction: **~14.68%**
+
+**Giant Yeti**
+* Hit: **25.79% ±2.41%** (341)
+* Crit: **2.04% ±0.78%** (27)
+* Miss: **7.03% ±1.41%** (93)
+* Parry: **14.67% ±1.95%** (194)
+* Dodge: **5.75% ±1.28%** (76)
+* Block: **5.07% ±1.21%** (67)
+* Glancing: **39.64% ±2.69%** (524)
+* Glance Reduction: **~14.98%**
+
+**Totals (4.53% crit chance)**
+* Hit: **26.41% ±1.66%** (742)
+* Crit: **1.89% ±0.51%** (53)
+* Miss: **6.58% ±0.94%** (185)
+* Parry: **14.41% ±1.33%** (405)
+* Dodge: **5.84% ±0.88%** (164)
+* Block: **5.23% ±0.84%** (147)
+* Glancing: **39.64% ±1.85%** (1114)
+* Glance Reduction: **~14.88%**
