@@ -18,12 +18,12 @@ Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
 3|40%|35%
 
 ### Weapon Skill (for +3 levels target)
-Weapon skill's effect on glancing damage reduction seems to follow Beaza's formulas from wowwiki:
+Weapon skill's effect on glancing damage reduction seems to follow Beaza's formulas from wowwiki (note this applies to melee classes only, non-melee formula slightly different):
 
 ```
 Low end: 1.3 - 0.05*(defense-skill) capped at 0.91
-High end: 1.2 - 0.03*(defense-skill) capped at 0.99
-Reduction: (high + low) / 2
+High end: 1.2 - 0.03*(defense-skill) min of 0.2 and capped at 0.99
+Average Reduction: (high + low) / 2
 ```
 
 ΔDefense/Skill|Glancing penalty|Hit bonus
