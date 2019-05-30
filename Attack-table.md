@@ -10,7 +10,6 @@ Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
 
 ## Work-in-progress results of our tests
 ### Glancing blows
-
 ΔLevel|Chance to occur|Damage penalty
 :---:|:---:|:---:
 0|10%|5%
@@ -19,7 +18,15 @@ Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
 3|40%|35%
 
 ### Weapon Skill (for +3 levels target)
-ΔSkill/Defense|Glancing penalty|Hit bonus
+Weapon skill's effect on glancing damage reduction seems to follow Beaza's formulas from wowwiki:
+
+```
+Low end: 1.3 - 0.05*(defense-skill) capped at 0.91
+High end: 1.2 - 0.03*(defense-skill) capped at 0.99
+Reduction: (high + low) / 2
+```
+
+ΔDefense/Skill|Glancing penalty|Hit bonus
 :---:|:---:|:---:
 15|35%|0%
 14|N/A|N/A
