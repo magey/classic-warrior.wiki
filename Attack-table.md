@@ -36,6 +36,7 @@ Reduction: (high + low) / 2
 10|15%|2%
 
 ## Test breakdown
+**Note:** all hits are white only
 ### Equal level target (n=5001)
 
 Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
