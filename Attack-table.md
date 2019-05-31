@@ -52,7 +52,7 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Highland Strider (30)|1013|[link](https://
 * Dodge: **5.29% ±0.71%** (211)
 * Block: **4.59% ±0.66%** (183)
 * Glancing: **9.93% ±0.95%** (396)
-* Glance Reduction: **~3.97%**
+* Glance Reduction: **~3.98%**
 
 **Highland Strider**
 * Hit: **64.66% ±3.00%** (655)
@@ -62,7 +62,7 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Highland Strider (30)|1013|[link](https://
 * Dodge: **5.33% ±1.41%** (54)
 * Block: **6.02% ±1.49%** (61)
 * Glancing: **9.48% ±1.84%** (96)
-* Glance Reduction: **~4.24%**
+* Glance Reduction: **~4.50%**
 
 **Totals (4.37% crit chance)**
 * Hit: **65.09% ±1.35%** (3255)
@@ -72,7 +72,7 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Highland Strider (30)|1013|[link](https://
 * Dodge: **5.30% ±0.63%** (265)
 * Block: **4.88% ±0.61%** (244)
 * Glancing: **9.84% ±0.84%** (492)
-* Glance Reduction: **~4.08%**
+* Glance Reduction: **~4.15%**
 
 ### Target at +3 levels (n=4567)
 Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
@@ -89,7 +89,7 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Yeti (33)|1180|[link](https://git
 * Dodge: **6.39% ±1.27%** (95)
 * Block: **4.51% ±1.08%** (67)
 * Glancing: **40.42% ±2.55%** (601)
-* Glance Reduction: **~35.42%**
+* Glance Reduction: **~35.41%**
 
 **Giant Yeti**
 * Hit: **26.26% ±2.02%** (499)
@@ -99,7 +99,7 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Yeti (33)|1180|[link](https://git
 * Dodge: **7.00% ±1.17%** (133)
 * Block: **4.53% ±0.95%** (86)
 * Glancing: **37.74% ±2.22%** (717)
-* Glance Reduction: **~35.24%**
+* Glance Reduction: **~35.18%**
 
 **Mountain Yeti**
 * Hit: **25.42% ±2.54%** (300)
@@ -109,7 +109,7 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Yeti (33)|1180|[link](https://git
 * Dodge: **5.93% ±1.38%** (70)
 * Block: **5.34% ±1.31%** (63)
 * Glancing: **40.08% ±2.85%** (473)
-* Glance Reduction: **~35.20%**
+* Glance Reduction: **~34.66%**
 
 **Totals (4.19% crit chance)**
 * Hit: **25.86% ±1.30%** (1181)
@@ -119,13 +119,14 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Yeti (33)|1180|[link](https://git
 * Dodge: **6.53% ±0.73%** (298)
 * Block: **4.73% ±0.63%** (216)
 * Glancing: **39.22% ±1.44%** (1791)
-* Glance Reduction: **~34.97%**
+* Glance Reduction: **~35.06%**
 
-### Target at +3 levels, +5 weapon skill (n=2810)
+### Target at +3 levels, +5 weapon skill (n=4064)
 Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
 :---:|:---:|:---:|:---:|:---:|:---:|:---:
 Vilius#7683 (20)|Warrior|105/105|4.69%|Antlered Courser (23)|1488|[link](https://github.com/magey/classic-warrior/files/3221106/Vilius_weapon_skill_axe_20v23.txt)
 Towneh#2626 (30)|Warrior|155/155|4.34%|Giant Yeti (33)|1322|[link](https://github.com/magey/classic-warrior/files/3230257/Towneh_weapon_skill_axe_30vs33.txt)
+magey#0001 (10)|Rogue|55/55|10.49%|Fleshripper (13)|1254|[link]()
 
 **Antlered Courser**
 * Hit: **26.95% ±2.30%** (401)
@@ -135,7 +136,7 @@ Towneh#2626 (30)|Warrior|155/155|4.34%|Giant Yeti (33)|1322|[link](https://githu
 * Dodge: **5.91% ±1.22%** (88)
 * Block: **5.38% ±1.17%** (80)
 * Glancing: **39.65% ±2.54%** (590)
-* Glance Reduction: **~14.68%**
+* Glance Reduction: **~15.25%**
 
 **Giant Yeti**
 * Hit: **25.79% ±2.41%** (341)
@@ -145,14 +146,24 @@ Towneh#2626 (30)|Warrior|155/155|4.34%|Giant Yeti (33)|1322|[link](https://githu
 * Dodge: **5.75% ±1.28%** (76)
 * Block: **5.07% ±1.21%** (67)
 * Glancing: **39.64% ±2.69%** (524)
-* Glance Reduction: **~14.98%**
+* Glance Reduction: **~14.62%**
 
-**Totals (4.53% crit chance)**
-* Hit: **26.41% ±1.66%** (742)
-* Crit: **1.89% ±0.51%** (53)
-* Miss: **6.58% ±0.94%** (185)
-* Parry: **14.41% ±1.33%** (405)
-* Dodge: **5.84% ±0.88%** (164)
-* Block: **5.23% ±0.84%** (147)
-* Glancing: **39.64% ±1.85%** (1114)
-* Glance Reduction: **~14.88%**
+**Fleshripper**
+* Hit: **22.17% ±2.35%** (278)
+* Crit: **7.50% ±1.49%** (94)
+* Miss: **5.90% ±1.33%** (74)
+* Parry: **11.16% ±1.78%** (140)
+* Dodge: **5.90% ±1.33%** (74)
+* Block: **6.14% ±1.36%** (77)
+* Glancing: **41.23% ±2.78%** (517)
+* Glance Reduction: **~14.26%**
+
+**Totals (6.37% crit chance)**
+* Hit: **25.10% ±1.36%** (1020)
+* Crit: **3.62% ±0.59%** (147)
+* Miss: **6.37% ±0.77%** (259)
+* Parry: **13.41% ±1.07%** (545)
+* Dodge: **5.86% ±0.74%** (238)
+* Block: **5.51% ±0.72%** (224)
+* Glancing: **40.13% ±1.54%** (1631)
+* Glance Reduction: **~15.29%**
