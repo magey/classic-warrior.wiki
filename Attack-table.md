@@ -126,7 +126,7 @@ Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
 :---:|:---:|:---:|:---:|:---:|:---:|:---:
 Vilius#7683 (20)|Warrior|105/105|4.69%|Antlered Courser (23)|1488|[link](https://github.com/magey/classic-warrior/files/3221106/Vilius_weapon_skill_axe_20v23.txt)
 Towneh#2626 (30)|Warrior|155/155|4.34%|Giant Yeti (33)|1322|[link](https://github.com/magey/classic-warrior/files/3230257/Towneh_weapon_skill_axe_30vs33.txt)
-magey#0001 (10)|Rogue|55/55|10.49%|Fleshripper (13)|1254|[link](https://github.com/magey/classic-warrior/files/3239231/magey_55_weapon_skill_10v13.txt)
+magey#0001 (10)<br>Scylla#0001|Rogue|55/55|10.49%|Fleshripper (13)|1254|[link](https://github.com/magey/classic-warrior/files/3239231/magey_55_weapon_skill_10v13.txt)
 
 **Antlered Courser**
 * Hit: **26.95% ±2.30%** (401)
