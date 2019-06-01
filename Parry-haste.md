@@ -1,4 +1,3 @@
-### Parry haste
 Initial analysis of all the data we have shows this behavior for NPC parry (the blue line is time remaining on swing, the orange line is the haste):
 
 ![NPC parry haste](https://user-images.githubusercontent.com/44882404/58754237-7c02c400-84d4-11e9-8fa8-6132c255b509.png)
