@@ -7,6 +7,7 @@ Everything we know so far about attack tables in WoW Classic.
   * [Parry haste](#parry-haste)
 - [Test breakdown](#test-breakdown)
   * [Equal level target (n=5001)](#equal-level-target-n5001)
+  * [Target at +1 level (n=2000)](#target-at-1-level-n2000)
   * [Target at +2 levels (n=1999)](#target-at-2-levels-n1999)
   * [Target at +3 levels (n=4567)](#target-at-3-levels-n4567)
   * [Target at +3 levels, +5 weapon skill (n=4064)](#target-at-3-levels-5-weapon-skill-n4064)
@@ -101,7 +102,7 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Highland Strider (30)|1013|[link](https://
 * Glancing: **9.84% ±0.84%** (492)
 * Glance Reduction: **~4.15%**
 
-### Target at +1 levels (n=2000)
+### Target at +1 level (n=2000)
 Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
 :---:|:---:|:---:|:---:|:---:|:---:|:---:
 dmzor#3092 (30)|Paladin|150/150|3.88%|Snapjaw (31)|2000|[link](https://github.com/magey/classic-warrior/files/3244259/dmzor_150_weapon_skill_30v31.txt)
