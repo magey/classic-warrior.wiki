@@ -77,7 +77,7 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Highland Strider (30)|1013|[link](https://
 ### Target at +2 levels (n=1999)
 Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
 :---:|:---:|:---:|:---:|:---:|:---:|:---:
-dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Lion (32)|1180|[link](https://github.com/magey/classic-warrior/files/3244207/dmzor_150_weapon_skill_30v32.txt)
+dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Lion (32)|1999|[link](https://github.com/magey/classic-warrior/files/3244207/dmzor_150_weapon_skill_30v32.txt)
 
 * Hit: **45.27% ±2.23%** (905)
 * Crit: **1.75% ±0.59%** (35)
