@@ -101,6 +101,20 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Highland Strider (30)|1013|[link](https://
 * Glancing: **9.84% ±0.84%** (492)
 * Glance Reduction: **~4.15%**
 
+### Target at +1 levels (n=2000)
+Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
+:---:|:---:|:---:|:---:|:---:|:---:|:---:
+dmzor#3092 (30)|Paladin|150/150|3.88%|Snapjaw (31)|2000|[link](https://github.com/magey/classic-warrior/files/3244259/dmzor_150_weapon_skill_30v31.txt)
+
+* Hit: **55.20% ±2.22%** (1104)
+* Crit: **2.25% ±0.66%** (45)
+* Miss: **6.00% ±1.06%** (120)
+* Parry: **5.75% ±1.04%** (115)
+* Dodge: **5.95% ±1.06%** (119)
+* Block: **4.55% ±0.93%** (91)
+* Glancing: **20.30% ±1.80%** (406)
+* Glance Reduction: **~4.85%**
+
 ### Target at +2 levels (n=1999)
 Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
 :---:|:---:|:---:|:---:|:---:|:---:|:---:
