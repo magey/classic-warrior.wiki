@@ -22,14 +22,14 @@ Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
 ## Work-in-progress results of our tests
 Note: these numbers are our current estimates and should be taken with a grain of salt; they can change when we get more data.
 ### Glancing blows
-ΔLevel|Chance to occur|Damage penalty
+ΔLevel|Chance to occur|Base damage penalty
 :---:|:---:|:---:
 0|10%|5%
-1|N/A|N/A
-2|N/A|N/A
+1|20%|5%
+2|30%|15%
 3|40%|35%
 
-### Weapon Skill (for +3 levels target)
+### Weapon Skill
 Weapon skill's effect on glancing damage reduction seems to follow Beaza's formulas from wowwiki (note this applies to melee classes only, non-melee formula slightly different):
 
 ```
@@ -38,14 +38,26 @@ High end: 1.2 - 0.03*(defense-skill) min of 0.2 and capped at 0.99
 Average Reduction: (high + low) / 2
 ```
 
-ΔDefense/Skill|Glancing penalty|Hit bonus
+The following table uses Beaza's formula to fill in the missing values of glancing damage penalty. The miss chance formula is a rough estimate from the few data points we have; it will be continously verified/updated.
+
+ΔDefense/Skill|Glancing penalty|Miss chance
 :---:|:---:|:---:
-15|35%|0%
-14|N/A|N/A
-13|27%|N/A
-12|N/A|N/A
-11|N/A|N/A
-10|15%|2%
+15|35%|8.0%
+14|31%|7.8%
+13|27%|7.6%
+12|23%|7.4%
+11|19%|7.2%
+10|15%|6.0%
+9|11%|5.9%
+8|7%|5.8%
+7|5%|5.7%
+6|5%|5.6%
+5|5%|5.5%
+4|5%|5.4%
+3|5%|5.3%
+2|5%|5.2%
+1|5%|5.1%
+0|5%|5.0%
 
 ## Test breakdown
 **Note:** all hits are white only
