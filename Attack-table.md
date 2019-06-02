@@ -9,6 +9,7 @@ Everything we know so far about attack tables in WoW Classic.
   * [Target at +1 level (n=2000)](#target-at-1-level-n2000)
   * [Target at +2 levels (n=1999)](#target-at-2-levels-n1999)
   * [Target at +3 levels (n=4567)](#target-at-3-levels-n4567)
+  * [Target at +3 levels, +2 weapon skill (n=1200)](#target-at-3-levels-2-weapon-skill-n1200)
   * [Target at +3 levels, +5 weapon skill (n=4064)](#target-at-3-levels-5-weapon-skill-n4064)
 
 ## Officially confirmed by Blizzard
@@ -171,6 +172,20 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Yeti (33)|1180|[link](https://git
 * Block: **4.73% ±0.63%** (216)
 * Glancing: **39.22% ±1.44%** (1791)
 * Glance Reduction: **~35.06%**
+
+### Target at +3 levels, +2 weapon skill (n=1200)
+Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
+:---:|:---:|:---:|:---:|:---:|:---:|:---:
+dmzor#3092 (30)|Paladin|150/150|8.96%|Plains Creeper (33)|1200|[link](https://github.com/magey/classic-warrior/files/3245172/dmzor_152_weapon_skill_30v33.txt)
+
+* Hit: **24.75% ±2.49%** (297)
+* Crit: **3.50% ±1.06%** (42)
+* Miss: **7.83% ±1.55%** (94)
+* Parry: **12.17% ±1.89%** (146)
+* Dodge: **5.17% ±1.28%** (62)
+* Block: **3.42% ±1.05%** (41)
+* Glancing: **43.17% ±2.86%** (518)
+* Glance Reduction: **~26.86%**
 
 ### Target at +3 levels, +5 weapon skill (n=4064)
 Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
