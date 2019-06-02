@@ -3,7 +3,7 @@ Everything we know so far about attack tables in WoW Classic.
 - [Officially confirmed by Blizzard](#officially-confirmed-by-blizzard)
 - [Work-in-progress results of our tests](#work-in-progress-results-of-our-tests)
   * [Glancing blows](#glancing-blows)
-  * [Weapon Skill (for +3 levels target)](#weapon-skill-for-3-levels-target)
+  * [Weapon Skill](#weapon-skill)
 - [Test breakdown](#test-breakdown)
   * [Equal level target (n=5001)](#equal-level-target-n5001)
   * [Target at +1 level (n=2000)](#target-at-1-level-n2000)
