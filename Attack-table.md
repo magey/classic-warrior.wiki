@@ -42,24 +42,24 @@ Average Reduction: (high + low) / 2
 
 The following table uses Beaza's formula to fill in the missing values of glancing damage penalty. The miss chance formula is a rough estimate from the few data points we have; it will be continously verified/updated.
 
-ΔDefense/Skill|Glancing penalty|Miss chance
-:---:|:---:|:---:
-15|35%|8.0%
-14|31%|7.8%
-13|27%|7.6%
-12|23%|7.4%
-11|19%|7.2%
-10|15%|6.0%
-9|11%|5.9%
-8|7%|5.8%
-7|5%|5.7%
-6|5%|5.6%
-5|5%|5.5%
-4|5%|5.4%
-3|5%|5.3%
-2|5%|5.2%
-1|5%|5.1%
-0|5%|5.0%
+ΔDefense/Skill|Glancing penalty|Miss chance|Hit cap
+:---:|:---:|:---:|:---:
+15|35%|8.0%|9.0%
+14|31%|7.8%|8.8%
+13|27%|7.6%|8.6%
+12|23%|7.4%|8.4%
+11|19%|7.2%|8.2%
+10|15%|6.0%|6.0%
+9|11%|5.9%|5.9%
+8|7%|5.8%|5.8%
+7|5%|5.7%|5.7%
+6|5%|5.6%|5.6%
+5|5%|5.5%|5.5%
+4|5%|5.4%|5.4%
+3|5%|5.3%|5.3%
+2|5%|5.2%|5.2%
+1|5%|5.1%|5.1%
+0|5%|5.0%|5.0%
 
 ## Test breakdown
 **Note:** all hits are white only
