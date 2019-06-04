@@ -1,10 +1,11 @@
 First, thank you for taking the time & effort to help contribute.
 
 ## Current tests of interest by order of priority
-1. Vs. a +3 levels mob with no bonus weapon skill and 1% hit from gear/talents
-2. Vs. a +3 levels mob with 5 bonus weapon skill and no hit from gear/talents
-3. Vs. a +3 levels mob with 5 bonus weapon skill and 1% hit from gear/talents
-4. Vs. a +3 levels mob with any other non-zero amount of bonus weapon skill and no hit from gear/talents
+1. Attacks vs. a +3 levels mob with no bonus weapon skill and 1% hit from gear/talents
+2. Attacks vs. a +3 levels mob with 5 bonus weapon skill and no hit from gear/talents
+3. Attacks vs. a +3 levels mob with 5 bonus weapon skill and 1% hit from gear/talents
+4. Attacks vs. a +3 levels mob with any other non-zero amount of bonus weapon skill and no hit from gear/talents
+5. Procs of the Warrior/Rogue Sword Specialization talent via instant attacks
 
 ## How to contribute combat logs for analysis
 
@@ -29,5 +30,5 @@ First, thank you for taking the time & effort to help contribute.
 
 ### Warrior
 * Preferably make an Orc or Human Warrior since that increases the variety of tests that you can perform.
+* Remember that at level 30 you have access to the Sword Specialization talent which can give you 1% chance to get an extra attack with swords.
 * This goes without saying but stay in Defensive Stance, use Demoralizing Shout, use Shield Block on cooldown and if possible use a Troll's Blood Potion to maximize your uptime.
-
