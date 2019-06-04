@@ -1,5 +1,3 @@
-# Contributing
-
 First, thank you for taking the time & effort to help contribute.
 
 ## Current tests of interest by order of priority
