@@ -24,9 +24,10 @@ First, thank you for taking the time & effort to help contribute.
 * Remember that at level 30 you have access to the Precision talent which can increase hit chance, to the Mace Specialization talent which can give you 1 weapon skill point with Maces and to the Sword Specialization talent which can give you 1% chance to get an extra attack with swords.
 
 ### Paladin
-* Preferably make a Human paladin since that increases the variety of tests that you can perform.
+* Preferably make a Human Paladin since that increases the variety of tests that you can perform.
 * Use Seal of the Crusader for high attack speed. It's fine if you don't have 100% uptime during the recording - we can compensate for this during log analysis.
 
 ### Warrior
+* Preferably make an Orc or Human Warrior since that increases the variety of tests that you can perform.
 * This goes without saying but stay in Defensive Stance, use Demoralizing Shout, use Shield Block on cooldown and if possible use a Troll's Blood Potion to maximize your uptime.
 
