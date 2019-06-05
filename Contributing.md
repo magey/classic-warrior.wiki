@@ -5,11 +5,13 @@ First, thank you for taking the time & effort to help contribute.
 2. Attacks vs. a +3 levels mob with 5 bonus weapon skill and no hit from gear/talents
 3. Attacks vs. a +3 levels mob with 5 bonus weapon skill and 1% hit from gear/talents
 4. Attacks vs. a +3 levels mob with any other non-zero amount of bonus weapon skill and no hit from gear/talents
-5. Procs of the Warrior/Rogue Sword Specialization talent via instant attacks
+5. Bloodthirst/Shield Slam vs. +3 levels mob with 5 bonus weapon skill and no hit from gear/talents
+6. Procs of Windfury Totem via instant attacks
+7. Procs of the Warrior/Rogue Sword Specialization talent via instant attacks
 
 ## How to contribute combat logs for analysis
 
-* It's recommended that you find the fastest weapon of the type you intend to use to maximize the number of hits. You can use a query [like this](https://itemization.info/?search=subtype%3Amace+maxlevel%3A30+sortasc%3Aspeed) to figure out what weapons are available to you.
+* It's recommended that you find the fastest weapon of the type you intend to use to maximize the number of hits. You can use a query [like this](https://itemization.info/?search=subtype%3Amace+maxlevel%3A40+sortasc%3Aspeed) to figure out what weapons are available to you.
 * Make sure your weapon skill is maxed out on all the weapon types you plan to use.
 * Take careful note of your crit, hit and weapon skill bonuses from gear and/or talents.
 * Activate combat log recording by typing `/combatlog`. This will print out a message like `Combat being logged to Logs\WoWCombatLog.txt`. Note that you can toggle the logging off by typing `/combatlog` again. This is useful if you want to take a break and go do other stuff or do something that you don't want to taint the logged hits.
@@ -22,7 +24,7 @@ First, thank you for taking the time & effort to help contribute.
 
 ### Rogue
 * Keep Slice & Dice up as it's a big boost to maximize the number of hits.
-* Remember that at level 30 you have access to the Precision talent which can increase hit chance, to the Mace Specialization talent which can give you 1 weapon skill point with Maces and to the Sword Specialization talent which can give you 1% chance to get an extra attack with swords.
+* Remember that at level 40 you have access to the Precision talent which can increase hit chance, to the Weapon Expertise/Mace Specialization talents which can give you weapon skill points and to the Sword Specialization talent which can give you 5% chance to get an extra attack with swords.
 
 ### Paladin
 * Preferably make a Human Paladin since that increases the variety of tests that you can perform.
@@ -30,5 +32,5 @@ First, thank you for taking the time & effort to help contribute.
 
 ### Warrior
 * Preferably make an Orc or Human Warrior since that increases the variety of tests that you can perform.
-* Remember that at level 30 you have access to the Sword Specialization talent which can give you 1% chance to get an extra attack with swords.
+* If you're testing white hits/weapon skill, spec into Bloodthirst or Shield Slam and use them on cooldown so we can collect data for those as well and determine whether they are affected by weapon skill
 * This goes without saying but stay in Defensive Stance, use Demoralizing Shout, use Shield Block on cooldown and if possible use a Troll's Blood Potion to maximize your uptime.
