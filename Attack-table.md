@@ -10,7 +10,7 @@ Everything we know so far about attack tables in WoW Classic.
   * [Target at +2 levels (n=1999)](#target-at-2-levels-n1999)
   * [Target at +3 levels (n=4567)](#target-at-3-levels-n4567)
   * [Target at +3 levels, +2 weapon skill (n=1200)](#target-at-3-levels-2-weapon-skill-n1200)
-  * [Target at +3 levels, +5 weapon skill (n=4064)](#target-at-3-levels-5-weapon-skill-n4064)
+  * [Target at +3 levels, +5 weapon skill (n=9925)](#target-at-3-levels-5-weapon-skill-n9925)
 
 ## Officially confirmed by Blizzard
 Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
@@ -188,12 +188,14 @@ dmzor#3092 (30)|Paladin|150/150|8.96%|Plains Creeper (33)|1200|[link](https://gi
 * Glancing: **43.17% ±2.86%** (518)
 * Glance Reduction: **~26.86%**
 
-### Target at +3 levels, +5 weapon skill (n=4064)
+### Target at +3 levels, +5 weapon skill (n=9925)
 Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
 :---:|:---:|:---:|:---:|:---:|:---:|:---:
 Vilius#7683 (20)|Warrior|105/105|4.69%|Antlered Courser (23)|1488|[link](https://github.com/magey/classic-warrior/files/3221106/Vilius_weapon_skill_axe_20v23.txt)
 Towneh#2626 (30)|Warrior|155/155|4.34%|Giant Yeti (33)|1322|[link](https://github.com/magey/classic-warrior/files/3230257/Towneh_weapon_skill_axe_30vs33.txt)
 magey#0001 (10)<br>Scylla#0001|Rogue|55/55|10.49%|Fleshripper (13)|1254|[link](https://github.com/magey/classic-warrior/files/3239231/magey_55_weapon_skill_10v13.txt)
+Trevor#7325 (40)|Warrior|205/205|18.48%|Grimtotem Shaman (43)<br>Longtooth Howler(43)|2437|[link](https://github.com/magey/classic-warrior/files/3270009/Puffymuffins_205_skill_18.48_crit_40v43.txt)
+Towneh#2626 (40)|Warrior|205/205|10.89%|Steeljaw Snapper (43)|3424|[link](https://github.com/magey/classic-warrior/files/3270007/Towneh_205_skill_10.89_crit_40v43.txt)
 
 **Antlered Courser**
 * Hit: **26.95% ±2.30%** (401)
@@ -225,12 +227,32 @@ magey#0001 (10)<br>Scylla#0001|Rogue|55/55|10.49%|Fleshripper (13)|1254|[link](h
 * Glancing: **41.23% ±2.78%** (517)
 * Glance Reduction: **~14.26%**
 
-**Totals (6.37% crit chance)**
-* Hit: **25.10% ±1.36%** (1020)
-* Crit: **3.62% ±0.59%** (147)
-* Miss: **6.37% ±0.77%** (259)
-* Parry: **13.41% ±1.07%** (545)
-* Dodge: **5.86% ±0.74%** (238)
-* Block: **5.51% ±0.72%** (224)
-* Glancing: **40.13% ±1.54%** (1631)
-* Glance Reduction: **~15.29%**
+**Grimtotem Shaman, Longtooth Howler**
+* Hit: **15.02% ±1.45%** (366)
+* Crit: **12.68% ±1.35%** (309)
+* Miss: **6.20% ±0.98%** (151)
+* Parry: **13.34% ±1.38%** (325)
+* Dodge: **7.02% ±1.03%** (171)
+* Block: **4.68% ±0.86%** (114)
+* Glancing: **41.08% ±1.99%** (1001)
+* Glance Reduction: **~14.97%**
+
+**Steeljaw Snapper**
+* Hit: **23.04% ±1.44%** (789)
+* Crit: **4.99% ±0.74%** (171)
+* Miss: **5.23% ±0.76%** (179)
+* Parry: **14.46% ±1.20%** (495)
+* Dodge: **6.13% ±0.82%** (210)
+* Block: **5.20% ±0.76%** (178)
+* Glancing: **40.95% ±1.68%** (1402)
+* Glance Reduction: **~15.05%**
+
+**Totals (11.73% crit chance)**
+* Hit: **21.91% ±0.83%** (2175)
+* Crit: **6.32% ±0.49%** (627)
+* Miss: **5.93% ±0.47%** (589)
+* Parry: **13.75% ±0.69%** (1365)
+* Dodge: **6.24% ±0.49%** (619)
+* Block: **5.20% ±0.45%** (516)
+* Glancing: **40.64% ±0.99%** (4034)
+* Glance Reduction: **~15.35%**
