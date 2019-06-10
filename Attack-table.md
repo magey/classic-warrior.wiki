@@ -194,7 +194,7 @@ Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
 Vilius#7683 (20)|Warrior|105/105|4.69%|Antlered Courser (23)|1488|[link](https://github.com/magey/classic-warrior/files/3221106/Vilius_weapon_skill_axe_20v23.txt)
 Towneh#2626 (30)|Warrior|155/155|4.34%|Giant Yeti (33)|1322|[link](https://github.com/magey/classic-warrior/files/3230257/Towneh_weapon_skill_axe_30vs33.txt)
 magey#0001 (10)<br>Scylla#0001|Rogue|55/55|10.49%|Fleshripper (13)|1254|[link](https://github.com/magey/classic-warrior/files/3239231/magey_55_weapon_skill_10v13.txt)
-Trevor#7325 (40)|Warrior|205/205|18.48%|Grimtotem Shaman (43)<br>Longtooth Howler(43)|2437|[link](https://github.com/magey/classic-warrior/files/3270009/Puffymuffins_205_skill_18.48_crit_40v43.txt)
+Trevor#7325 (40)|Warrior|205/205|18.48%|Grimtotem Shaman (43)<br>Longtooth Howler (43)|2437|[link](https://github.com/magey/classic-warrior/files/3270009/Puffymuffins_205_skill_18.48_crit_40v43.txt)
 Towneh#2626 (40)|Warrior|205/205|10.89%|Steeljaw Snapper (43)|3424|[link](https://github.com/magey/classic-warrior/files/3270007/Towneh_205_skill_10.89_crit_40v43.txt)
 
 **Antlered Courser**
