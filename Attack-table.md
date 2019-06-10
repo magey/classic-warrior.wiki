@@ -252,7 +252,7 @@ Towneh#2626 (40)|Warrior|205/205|10.89%|Steeljaw Snapper (43)|3424|[link](https:
 
 **Grimtotem Shaman, Longtooth Howler**
 * Hit: **15.02% ±1.45%** (366)
-* Crit: **12.68% ±1.35%** (309)
+* Crit: **12.68% ±1.35%** (309) (possible beta bug - currently under investigation)
 * Miss: **6.20% ±0.98%** (151)
 * Parry: **13.34% ±1.38%** (325)
 * Dodge: **7.02% ±1.03%** (171)
