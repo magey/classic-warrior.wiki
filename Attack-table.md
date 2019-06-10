@@ -32,7 +32,7 @@ Note: these numbers are our current estimates and should be taken with a grain o
 3|40%|35%
 
 ### Weapon Skill
-Weapon skill's effect on glancing damage reduction seems to follow Beaza's formulas from wowwiki (note this applies to melee classes only, non-melee formula slightly different):
+Weapon skill's effect on glancing damage reduction seems to follow Beaza's [formulas from wowwiki](https://wowwiki.fandom.com/wiki/Miss?oldid=347982) (note this applies to melee classes only, non-melee formula slightly different):
 
 ```
 Low end: 1.3 - 0.05*(defense-skill) capped at 0.91
@@ -60,6 +60,20 @@ The following table uses Beaza's formula to fill in the missing values of glanci
 2|5%|5.2%|5.2%
 1|5%|5.1%|5.1%
 0|5%|5.0%|5.0%
+
+### Critical Strike
+
+Our test results match Blizzard's official statement; your critical strike chance is reduced by 1% for each level the target has above you. The change to your critical strike chance also seems to follow Beaza's [edits to wowwiki](https://wowwiki.fandom.com/wiki/Critical_strike?diff=prev&oldid=349108) which say increased weapon skill has no effect on your critical strike chance vs. higher level mobs; you still have ~3% suppression to your critical strike chance even with +5 weapon skill. Effectively, your crit suppression at +5 weapon skill is 3.2% since your spell book crit will also include the 0.2% crit chance you get from the weapon skill vs. same level mobs/players.
+
+Beaza's crit chance formulas can be summarized as follows:
+
+```
+If the target is a mob and attack rating minus defense is less than 0:
+    CritChance = PlayerCrit + (MIN(PlayerLevel*5,PlayerSkill) - TargetLevel*5) * 0.2%
+
+If the target is not a mob or the rating difference is above or equal to 0:
+    CritChance = PlayerCrit + (PlayerSkill - TargetLevel*5) * 0.04%
+```
 
 ## Test breakdown
 **Note:** all hits are white only
