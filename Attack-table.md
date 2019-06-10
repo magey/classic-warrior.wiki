@@ -247,7 +247,7 @@ Towneh#2626 (40)|Warrior|205/205|10.89%|Steeljaw Snapper (43)|3424|[link](https:
 * Glancing: **40.95% ±1.68%** (1402)
 * Glance Reduction: **~15.05%**
 
-**Totals (10.90% crit chance)**
+**Totals (10.90% crit chance, 10.16% corrected for possible beta bug - currently under investigation)**
 * Hit: **21.91% ±0.83%** (2175)
 * Crit: **6.32% ±0.49%** (627)
 * Miss: **5.93% ±0.47%** (589)
