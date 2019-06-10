@@ -80,12 +80,7 @@ If the target is not a mob or the rating difference is above or equal to 0:
 ### Block
 While Blizzard hasn't said anything about block chance specifically, we assumed it would function like dodge meaning vs. a +3 level mob you would have 6.5% chance to be blocked. We were confounded when the results of our tests showed ~5% block chance even for +3 level mobs. [Edits by Beaza](https://wowwiki.fandom.com/wiki/Block?diff=prev&oldid=349026) to the Block entry on wowwiki found recently state the following:
 
-```
-The base chance to block an attack is 5% and this is modified by a factor of the rating difference between the attacker's
-weapon skill and the defender's defense. Each point of difference adjusts the base chance by 0.1% if the target is a mob
-and 0.04% if the target is a player. Mobs level 9 and lower do not block as frequently, just as they are not missed as
-frequently as they should be. Also, mobs cannot block more than 5% of attacks regardless of rating difference.
-```
+`The base chance to block an attack is 5% and this is modified by a factor of the rating difference between the attacker's weapon skill and the defender's defense. Each point of difference adjusts the base chance by 0.1% if the target is a mob and 0.04% if the target is a player. Mobs level 9 and lower do not block as frequently, just as they are not missed as frequently as they should be. Also, mobs cannot block more than 5% of attacks regardless of rating difference.`
 
 Beaza's assertion that mobs cannot block more than 5% of attacks regardless of rating difference fits with our test results. While not an official confirmation, Beaza formulas have proven to be correct in other areas so this might be a hint that this behavior should be expected.
 
