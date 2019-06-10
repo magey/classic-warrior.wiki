@@ -4,6 +4,7 @@ Everything we know so far about attack tables in WoW Classic.
 - [Work-in-progress results of our tests](#work-in-progress-results-of-our-tests)
   * [Glancing blows](#glancing-blows)
   * [Weapon Skill](#weapon-skill)
+  * [Critical Strike](#critical-strike)
 - [Test breakdown](#test-breakdown)
   * [Equal level target (n=5001)](#equal-level-target-n5001)
   * [Target at +1 level (n=2000)](#target-at-1-level-n2000)
