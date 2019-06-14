@@ -3,8 +3,7 @@ Everything we know so far about attack tables in WoW Classic.
 - [Officially confirmed by Blizzard](#officially-confirmed-by-blizzard)
 - [Work-in-progress results of our tests](#work-in-progress-results-of-our-tests)
   * [Miss](#miss)
-  * [Glancing blow chance](#glancing-blow-chance)
-  * [Glancing blow damage reduction](#glancing-blow-damage-reduction)
+  * [Glancing blows](#glancing-blows)
   * [Weapon Skill](#weapon-skill)
   * [Dodge](#dodge)
   * [Block](#block)
@@ -52,7 +51,7 @@ If the target is a player:
 
 Which means with +5 weapon skill bonus you only have 6% chance to miss mobs 3 levels higher than you, instead of 8% with no weapon skill bonus.
 
-### Glancing blow chance
+### Glancing blows
 Out test results agree with Beaza's [formula on glancing blow chance from wowwiki](https://wowwiki.fandom.com/wiki/Weapon_skill?diff=prev&oldid=349241) which can be summarized as follows for melee classes:
 
 ```
@@ -66,8 +65,7 @@ GlancingChance = 10% + (TargetLevel*5 - MIN(AttackerLevel*5,AttackerSkill)) * 2%
 2|30%|15%
 3|40%|35%
 
-### Glancing blow damage reduction
-Glancing damage reduction seems to follow Beaza's [formulas from wowwiki](https://wowwiki.fandom.com/wiki/Weapon_skill?diff=prev&oldid=349241) as well (note this applies to melee classes only, non-melee formula slightly different):
+Glancing damage reduction also seems to follow Beaza's [formulas from wowwiki](https://wowwiki.fandom.com/wiki/Weapon_skill?diff=prev&oldid=349241) as well (note this applies to melee classes only, non-melee formula slightly different):
 
 ```
 Low end: 1.3 - 0.05*(defense-skill) capped at 0.91
