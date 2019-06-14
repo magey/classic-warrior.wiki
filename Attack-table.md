@@ -56,7 +56,7 @@ If the target is a mob below level 10:
     MissChance = NormalMissChance * (TargetLevel / 10)
 
 If the target is a player:
-    MissChance = 5% + (PlayerDefense*5 - AttackerSkill) * 0.04%
+    MissChance = 5% + (PlayerDefense - AttackerSkill) * 0.04%
 ```
 
 Our testing so far agrees with Beaza's formulas for the data points we have, but we're still missing a lot of data points to verify the entire range. The following table uses these formulas to fill in the missing values of glancing damage penalty and miss chance:
