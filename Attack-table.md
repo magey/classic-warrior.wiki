@@ -2,7 +2,9 @@ Everything we know so far about attack tables in WoW Classic.
 
 - [Officially confirmed by Blizzard](#officially-confirmed-by-blizzard)
 - [Work-in-progress results of our tests](#work-in-progress-results-of-our-tests)
-  * [Glancing blows](#glancing-blows)
+  * [Miss](#miss)
+  * [Glancing blow chance](#glancing-blow-chance)
+  * [Glancing blow damage reduction](#glancing-blow-damage-reduction)
   * [Weapon Skill](#weapon-skill)
   * [Dodge](#dodge)
   * [Block](#block)
