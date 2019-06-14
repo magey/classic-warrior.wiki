@@ -4,8 +4,9 @@ Everything we know so far about attack tables in WoW Classic.
 - [Work-in-progress results of our tests](#work-in-progress-results-of-our-tests)
   * [Glancing blows](#glancing-blows)
   * [Weapon Skill](#weapon-skill)
-  * [Critical Strike](#critical-strike)
+  * [Dodge](#dodge)
   * [Block](#block)
+  * [Critical Strike](#critical-strike)
 - [Test breakdown](#test-breakdown)
   * [Equal level target (n=5001)](#equal-level-target-n5001)
   * [Target at +1 level (n=2000)](#target-at-1-level-n2000)
@@ -63,6 +64,23 @@ The following table uses Beaza's formula to fill in the missing values of glanci
 1|5%|5.1%|5.1%
 0|5%|5.0%|5.0%
 
+### Dodge
+
+Blizzard states:
+
+`Creatures at your level have a 5% chance to Dodge your attacks. Each additional level the target has over the player grants them 0.5% additional chance to dodge. (So 6.5% chance to Dodge for creatures 3 levels above the player)`
+
+Beaza tells us something more detailed on his [wowwiki edits on Dodge](https://wowwiki.fandom.com/wiki/Dodge?diff=prev&oldid=347957):
+
+`Each point of Defense over the attacker's Attack skill adds 0.04% Dodge against players and 0.1% against mobs; on the other hand, each point of Defense below the attacker's Attack skill cuts Dodge by 0.04% against players and 0.1% against mobs.`
+
+### Block
+While Blizzard hasn't said anything about block chance specifically, we assumed it would function like dodge meaning vs. a +3 level mob you would have 6.5% chance to be blocked. We were confounded when the results of our tests showed ~5% block chance even for +3 level mobs. [Edits by Beaza](https://wowwiki.fandom.com/wiki/Block?diff=prev&oldid=349026) to the Block entry on wowwiki found recently state the following:
+
+`The base chance to block an attack is 5% and this is modified by a factor of the rating difference between the attacker's weapon skill and the defender's defense. Each point of difference adjusts the base chance by 0.1% if the target is a mob and 0.04% if the target is a player. Mobs level 9 and lower do not block as frequently, just as they are not missed as frequently as they should be. Also, mobs cannot block more than 5% of attacks regardless of rating difference.`
+
+Beaza's assertion that mobs cannot block more than 5% of attacks regardless of rating difference fits with our test results. While not an official confirmation, Beaza formulas have proven to be correct in other areas so this might be a hint that this behavior should be expected.
+
 ### Critical Strike
 
 Our test results match Blizzard's official statement; your critical strike chance is reduced by 1% for each level the target has above you. The change to your critical strike chance also seems to follow Beaza's [edits to wowwiki](https://wowwiki.fandom.com/wiki/Critical_strike?diff=prev&oldid=349108) which say increased weapon skill has no effect on your critical strike chance vs. higher level mobs; you still have ~3% suppression to your critical strike chance even with +5 weapon skill. Effectively, your crit suppression at +5 weapon skill is 3.2% since your spell book crit will also include the 0.2% crit chance you get from the weapon skill vs. same level mobs/players.
@@ -76,13 +94,6 @@ If the target is a mob and attack rating minus defense is less than 0:
 If the target is not a mob or the rating difference is above or equal to 0:
     CritChance = PlayerCrit + (PlayerSkill - TargetLevel*5) * 0.04%
 ```
-
-### Block
-While Blizzard hasn't said anything about block chance specifically, we assumed it would function like dodge meaning vs. a +3 level mob you would have 6.5% chance to be blocked. We were confounded when the results of our tests showed ~5% block chance even for +3 level mobs. [Edits by Beaza](https://wowwiki.fandom.com/wiki/Block?diff=prev&oldid=349026) to the Block entry on wowwiki found recently state the following:
-
-`The base chance to block an attack is 5% and this is modified by a factor of the rating difference between the attacker's weapon skill and the defender's defense. Each point of difference adjusts the base chance by 0.1% if the target is a mob and 0.04% if the target is a player. Mobs level 9 and lower do not block as frequently, just as they are not missed as frequently as they should be. Also, mobs cannot block more than 5% of attacks regardless of rating difference.`
-
-Beaza's assertion that mobs cannot block more than 5% of attacks regardless of rating difference fits with our test results. While not an official confirmation, Beaza formulas have proven to be correct in other areas so this might be a hint that this behavior should be expected.
 
 ## Test breakdown
 **Note:** all hits are white only
