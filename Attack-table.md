@@ -78,7 +78,7 @@ Combing these two gives us the following formulas:
 
 ```
 If the target is a mob:
-    DodgeChance = 5% + (TargetDefense - AttackerSkill) * 0.1%
+    DodgeChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.1%
 
 If the target is a player:
     DodgeChance = PlayerDodge + (PlayerDefense - AttackerSkill) * 0.04%
