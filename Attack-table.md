@@ -26,24 +26,13 @@ Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
 
 ## Work-in-progress results of our tests
 Note: these numbers are our current estimates and should be taken with a grain of salt; they can change when we get more data.
-### Glancing blows
-ΔLevel|Chance to occur|Base damage penalty
-:---:|:---:|:---:
-0|10%|5%
-1|20%|5%
-2|30%|15%
-3|40%|35%
 
-### Weapon Skill
-Weapon skill's effect on glancing damage reduction seems to follow Beaza's [formulas from wowwiki](https://wowwiki.fandom.com/wiki/Weapon_skill?diff=prev&oldid=349241) (note this applies to melee classes only, non-melee formula slightly different):
+### Miss
+Blizzard states:
 
-```
-Low end: 1.3 - 0.05*(defense-skill) capped at 0.91
-High end: 1.2 - 0.03*(defense-skill) min of 0.2 and capped at 0.99
-Average Reduction: (high + low) / 2
-```
+>Players have an 8% chance to miss a creature that is 3 levels above them
 
-Miss chance also seems to follow Beaza's formula found in his [edits to Miss on wowwiki](https://wowwiki.fandom.com/wiki/Miss?oldid=347982):
+Miss chance seems to follow Beaza's formula found in his [edits to Miss on wowwiki](https://wowwiki.fandom.com/wiki/Miss?oldid=347982) as shown by our data, which also agrees with Blizzard's statement above. Summarized:
 
 ```
 If the target is a mob and defense minus attack rating is 11 or more:
@@ -59,6 +48,32 @@ If the target is a player:
     MissChance = 5% + (PlayerDefense - AttackerSkill) * 0.04%
 ```
 
+Which means with +5 weapon skill bonus you only have 6% chance to miss mobs 3 levels higher than you, instead of 8% with no weapon skill bonus.
+
+### Glancing blow chance
+Out test results agree with Beaza's [formula on glancing blow chance from wowwiki](https://wowwiki.fandom.com/wiki/Weapon_skill?diff=prev&oldid=349241) which can be summarized as follows for melee classes:
+
+```
+GlancingChance = 10% + (TargetLevel*5 - MIN(AttackerLevel*5,AttackerSkill)) * 2%
+```
+
+ΔLevel|Chance to occur|Base damage penalty
+:---:|:---:|:---:
+0|10%|5%
+1|20%|5%
+2|30%|15%
+3|40%|35%
+
+### Glancing blow damage reduction
+Glancing damage reduction seems to follow Beaza's [formulas from wowwiki](https://wowwiki.fandom.com/wiki/Weapon_skill?diff=prev&oldid=349241) as well (note this applies to melee classes only, non-melee formula slightly different):
+
+```
+Low end: 1.3 - 0.05*(defense-skill) capped at 0.91
+High end: 1.2 - 0.03*(defense-skill) min of 0.2 and capped at 0.99
+Average Reduction: (high + low) / 2
+```
+
+### Weapon Skill
 Our testing so far agrees with Beaza's formulas for the data points we have, but we're still missing a lot of data points to verify the entire range. The following table uses these formulas to fill in the missing values of glancing damage penalty and miss chance:
 
 ΔDefense/Skill|Glancing penalty|Miss chance|Hit cap
@@ -84,11 +99,11 @@ Our testing so far agrees with Beaza's formulas for the data points we have, but
 
 Blizzard states:
 
-`Creatures at your level have a 5% chance to Dodge your attacks. Each additional level the target has over the player grants them 0.5% additional chance to dodge. (So 6.5% chance to Dodge for creatures 3 levels above the player)`
+>Creatures at your level have a 5% chance to Dodge your attacks. Each additional level the target has over the player grants them 0.5% additional chance to dodge. (So 6.5% chance to Dodge for creatures 3 levels above the player)
 
 Beaza tells us something more detailed on his [wowwiki edits on Dodge](https://wowwiki.fandom.com/wiki/Dodge?diff=prev&oldid=347957):
 
-`Each point of Defense over the attacker's Attack skill adds 0.04% Dodge against players and 0.1% against mobs; on the other hand, each point of Defense below the attacker's Attack skill cuts Dodge by 0.04% against players and 0.1% against mobs.`
+>Each point of Defense over the attacker's Attack skill adds 0.04% Dodge against players and 0.1% against mobs; on the other hand, each point of Defense below the attacker's Attack skill cuts Dodge by 0.04% against players and 0.1% against mobs.
 
 Combing these two gives us the following formulas:
 
@@ -103,7 +118,7 @@ If the target is a player:
 ### Block
 While Blizzard hasn't said anything about block chance specifically, we assumed it would function like dodge meaning vs. a +3 level mob you would have 6.5% chance to be blocked. We were confounded when the results of our tests showed ~5% block chance even for +3 level mobs. [Edits by Beaza](https://wowwiki.fandom.com/wiki/Block?diff=prev&oldid=349026) to the Block entry on wowwiki found recently state the following:
 
-`The base chance to block an attack is 5% and this is modified by a factor of the rating difference between the attacker's weapon skill and the defender's defense. Each point of difference adjusts the base chance by 0.1% if the target is a mob and 0.04% if the target is a player. Mobs level 9 and lower do not block as frequently, just as they are not missed as frequently as they should be. Also, mobs cannot block more than 5% of attacks regardless of rating difference.`
+>The base chance to block an attack is 5% and this is modified by a factor of the rating difference between the attacker's weapon skill and the defender's defense. Each point of difference adjusts the base chance by 0.1% if the target is a mob and 0.04% if the target is a player. Mobs level 9 and lower do not block as frequently, just as they are not missed as frequently as they should be. Also, mobs cannot block more than 5% of attacks regardless of rating difference.
 
 Beaza's assertion that mobs cannot block more than 5% of attacks regardless of rating difference fits with our test results. While not an official confirmation, Beaza formulas have proven to be correct in other areas so this might be a hint that this behavior should be expected.
 
