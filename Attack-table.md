@@ -35,7 +35,7 @@ Note: these numbers are our current estimates and should be taken with a grain o
 3|40%|35%
 
 ### Weapon Skill
-Weapon skill's effect on glancing damage reduction seems to follow Beaza's [formulas from wowwiki](https://wowwiki.fandom.com/wiki/Miss?oldid=347982) (note this applies to melee classes only, non-melee formula slightly different):
+Weapon skill's effect on glancing damage reduction seems to follow Beaza's [formulas from wowwiki](https://wowwiki.fandom.com/wiki/Weapon_skill?diff=prev&oldid=349241) (note this applies to melee classes only, non-melee formula slightly different):
 
 ```
 Low end: 1.3 - 0.05*(defense-skill) capped at 0.91
@@ -43,7 +43,23 @@ High end: 1.2 - 0.03*(defense-skill) min of 0.2 and capped at 0.99
 Average Reduction: (high + low) / 2
 ```
 
-The following table uses Beaza's formula to fill in the missing values of glancing damage penalty. The miss chance formula is a rough estimate from the few data points we have; it will be continously verified/updated.
+Miss chance also seems to follow Beaza's formula found in his [edits to Miss on wowwiki](https://wowwiki.fandom.com/wiki/Miss?oldid=347982):
+
+```
+If the target is a mob and defense minus attack rating is 11 or more:
+    MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.2%
+
+If the target is a mob and defense minus attack rating is 10 or less:
+    MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.1%
+
+If the target is a mob below level 10:
+    MissChance = NormalMissChance * (TargetLevel / 10)
+
+If the target is a player:
+    MissChance = 5% + (PlayerDefense*5 - AttackerSkill) * 0.04%
+```
+
+Our testing so far agrees with Beaza's formulas for the data points we have, but we're still missing a lot of data points to verify the entire range. The following table uses these formulas to fill in the missing values of glancing damage penalty and miss chance:
 
 ΔDefense/Skill|Glancing penalty|Miss chance|Hit cap
 :---:|:---:|:---:|:---:
