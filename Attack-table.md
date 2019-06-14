@@ -33,7 +33,7 @@ Blizzard states:
 
 >Players have an 8% chance to miss a creature that is 3 levels above them
 
-Miss chance seems to follow Beaza's formula found in his [edits to Miss on wowwiki](https://wowwiki.fandom.com/wiki/Miss?oldid=347982) as shown by our data, which also agrees with Blizzard's statement above. Summarized:
+Our data shows that Miss chance seems to follow Beaza's formula found in his [edits to Miss on wowwiki](https://wowwiki.fandom.com/wiki/Miss?oldid=347982), which also agrees with Blizzard's statement above. Summarized:
 
 ```
 If the target is a mob and defense minus attack rating is 11 or more:
