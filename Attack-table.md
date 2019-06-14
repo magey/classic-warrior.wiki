@@ -74,6 +74,16 @@ Beaza tells us something more detailed on his [wowwiki edits on Dodge](https://w
 
 `Each point of Defense over the attacker's Attack skill adds 0.04% Dodge against players and 0.1% against mobs; on the other hand, each point of Defense below the attacker's Attack skill cuts Dodge by 0.04% against players and 0.1% against mobs.`
 
+Combing these two gives us the following formulas:
+
+```
+If the target is a mob:
+    DodgeChance = 5% + (TargetDefense - AttackerSkill) * 0.1%
+
+If the target is a player:
+    DodgeChance = PlayerDodge + (PlayerDefense - AttackerSkill) * 0.04%
+```
+
 ### Block
 While Blizzard hasn't said anything about block chance specifically, we assumed it would function like dodge meaning vs. a +3 level mob you would have 6.5% chance to be blocked. We were confounded when the results of our tests showed ~5% block chance even for +3 level mobs. [Edits by Beaza](https://wowwiki.fandom.com/wiki/Block?diff=prev&oldid=349026) to the Block entry on wowwiki found recently state the following:
 
