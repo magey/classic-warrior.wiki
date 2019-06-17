@@ -9,6 +9,7 @@ First, thank you for taking the time & effort to help contribute.
   * No bonus weapon skill and 1% hit from gear/talents
   * 5 bonus weapon skill and no hit from gear/talents
   * Any other non-zero amount of bonus weapon skill and no hit from gear/talents
+* Any other test from issues that are flagged `research needed` / `research in progress`
 
 ## Class-specific notes
 
