@@ -133,7 +133,7 @@ Our test results match Blizzard's official statement; your critical strike chanc
 
 >When the target is a mob and attack rating minus defense is less than 0, the change is critical hit chance is 0.2% per point of difference. If the target is not a mob or the rating difference is above 0 then the critical hit chance is adjusted 0.04% per point of difference.
 
-This means you still have 3% suppression `((300-315)*0.2%)` to your critical strike chance even with +5 weapon skill vs. +3 levels mobs. Effectively, your crit suppression at +5 weapon skill vs. +3 mobs is 3.2% since your spell book crit will also include the 0.2% crit chance you get from the weapon skill (which will only work against players).
+This means you still have -3% suppression `(300-315)*0.2%` to your critical strike chance even with +5 weapon skill vs. +3 levels mobs. Effectively, your crit suppression at +5 weapon skill vs. +3 mobs is 3.2% since your spell book crit will also include the 0.2% crit chance you get from the weapon skill (which will only work against players).
 
 Beaza's crit chance formulas can be summarized as follows:
 
