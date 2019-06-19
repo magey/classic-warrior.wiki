@@ -36,7 +36,7 @@ First, thank you for taking the time & effort to help contribute.
 * Take careful note of your crit, hit and weapon skill bonuses from gear and/or talents.
 * Activate combat log recording by typing `/combatlog`. This will print out a message like `Combat being logged to Logs\WoWCombatLog.txt`. Note that you can toggle the logging off by typing `/combatlog` again. This is useful if you want to take a break and go do other stuff or do something that you don't want to taint the logged hits.
 * Go hit some mobs that fit the level you want to test. For a more efficient use of your time it's recommended to not actually kill the mob but reset it every time it's about to die.
-* *DO NOT* attack mobs below level 10; they have a modifier on their total avoidance that reduces it based on their level.
+* *DO NOT* attack mobs below level 10; they have a modifier that reduces their total avoidance based on their level.
 * *DO NOT* use any skills or attacks which cause the mob to be unable to parry/dodge/block, like stuns/incapacitates/etc. as this will severly skew the log and make it unusable.
 * It's ok to use special attacks or spells; we can filter all that out and extract just the white hits from the combat log.
 * When you're done recording send the log along with your level, your crit/hit/weapon skill bonuses, the name of the mob(s) you attacked and their levels to magey#0001 on Discord (preferable) or post it in the Attack Table issue. It should be located at `<WoW installation directory>/_classic_beta_/Logs`.
