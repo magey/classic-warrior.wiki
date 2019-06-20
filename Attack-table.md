@@ -14,7 +14,7 @@ Everything we know so far about attack tables in WoW Classic.
   * [Target at +2 levels (n=1999)](#target-at-2-levels-n1999)
   * [Target at +3 levels (n=4567)](#target-at-3-levels-n4567)
   * [Target at +3 levels, +2 weapon skill (n=1200)](#target-at-3-levels-2-weapon-skill-n1200)
-  * [Target at +3 levels, +5 weapon skill (n=9925)](#target-at-3-levels-5-weapon-skill-n9925)
+  * [Target at +3 levels, +5 weapon skill (n=15015)](#target-at-3-levels-5-weapon-skill-n15015)
 
 ## Officially confirmed by Blizzard
 Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
@@ -154,7 +154,7 @@ Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
 Vilius#7683 (20)|Warrior|100/100|4.49%|Zhevra Courser (20)|3988|[link](https://github.com/magey/classic-warrior/files/3221104/Vilius_weapon_skill_dagger_20v20.txt)
 dmzor#3092 (30)|Paladin|150/150|3.88%|Highland Strider (30)|1013|[link](https://github.com/magey/classic-warrior/files/3234451/dmzor_150_weapon_skill_30v30.txt)
 
-**Zhevra Courser**
+**Vilius vs. Zhevra Courser**
 * Crit: **4.39% ±0.65%** (175)
 * Miss: **5.49% ±0.72%** (219)
 * Parry: **5.12% ±0.70%** (204)
@@ -163,7 +163,7 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Highland Strider (30)|1013|[link](https://
 * Glancing: **9.93% ±0.95%** (396)
 * Glance Reduction: **~3.98%**
 
-**Highland Strider**
+**dmzor vs. Highland Strider**
 * Hit: **64.66% ±3.00%** (655)
 * Crit: **4.34% ±1.28%** (44)
 * Miss: **5.23% ±1.40%** (53)
@@ -218,7 +218,7 @@ Vilius#7683 (20)|Warrior|100/100|4.49%|Antlered Courser (23)|1487|[link](https:/
 Towneh#2626 (30)|Warrior|150/150|4.14%|Giant Yeti (33)|1900|[link](https://github.com/magey/classic-warrior/files/3225208/Towneh_weapon_skill_dagger_30v33.txt)
 dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Yeti (33)|1180|[link](https://github.com/magey/classic-warrior/files/3234430/dmzor_150_weapon_skill_30v33.txt)
 
-**Antlered Courser**
+**Vilius vs. Antlered Courser**
 * Hit: **25.69% ±2.27%** (382)
 * Crit: **1.34% ±0.60%** (20)
 * Miss: **7.80% ±1.39%** (116)
@@ -228,7 +228,7 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Yeti (33)|1180|[link](https://git
 * Glancing: **40.42% ±2.55%** (601)
 * Glance Reduction: **~35.41%**
 
-**Giant Yeti**
+**Towneh vs. Giant Yeti**
 * Hit: **26.26% ±2.02%** (499)
 * Crit: **2.16% ±0.67%** (41)
 * Miss: **8.89% ±1.31%** (169)
@@ -238,7 +238,7 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Yeti (33)|1180|[link](https://git
 * Glancing: **37.74% ±2.22%** (717)
 * Glance Reduction: **~35.18%**
 
-**Mountain Yeti**
+**dmzor vs. Mountain Yeti**
 * Hit: **25.42% ±2.54%** (300)
 * Crit: **0.42% ±0.38%** (5)
 * Miss: **8.22% ±1.60%** (97)
@@ -272,16 +272,20 @@ dmzor#3092 (30)|Paladin|150/150|8.96%|Plains Creeper (33)|1200|[link](https://gi
 * Glancing: **43.17% ±2.86%** (518)
 * Glance Reduction: **~26.86%**
 
-### Target at +3 levels, +5 weapon skill (n=9925)
+### Target at +3 levels, +5 weapon skill (n=15015)
 Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
 :---:|:---:|:---:|:---:|:---:|:---:|:---:
 Vilius#7683 (20)|Warrior|105/105|4.69%|Antlered Courser (23)|1488|[link](https://github.com/magey/classic-warrior/files/3221106/Vilius_weapon_skill_axe_20v23.txt)
 Towneh#2626 (30)|Warrior|155/155|4.34%|Giant Yeti (33)|1322|[link](https://github.com/magey/classic-warrior/files/3230257/Towneh_weapon_skill_axe_30vs33.txt)
 magey#0001 (10)<br>Scylla#0001|Rogue|55/55|10.49%|Fleshripper (13)|1254|[link](https://github.com/magey/classic-warrior/files/3239231/magey_55_weapon_skill_10v13.txt)
-Trevor#7325 (40)|Warrior|205/205|18.48%|Grimtotem Shaman (43)<br>Longtooth Howler (43)|2437|[link](https://github.com/magey/classic-warrior/files/3270009/Puffymuffins_205_skill_18.48_crit_40v43.txt)
+Trevor#7325 (40)|Warrior|205/205|18.48%<sup>*</sup>|Grimtotem Shaman (43)<br>Longtooth Howler (43)|2437|[link](https://github.com/magey/classic-warrior/files/3270009/Puffymuffins_205_skill_18.48_crit_40v43.txt)
 Towneh#2626 (40)|Warrior|205/205|10.89%|Steeljaw Snapper (43)|3424|[link](https://github.com/magey/classic-warrior/files/3270007/Towneh_205_skill_10.89_crit_40v43.txt)
+Towneh#2626 (40)|Warrior|205/205|14.04%<sup>*</sup>|Steeljaw Snapper (43)|3425|[link](https://github.com/magey/classic-warrior/files/3311919/Towneh_Berserker_Stance_BT_205_skill_14.04_crit_40v43.txt)
+Vilius#7683 (40)|Warrior|205/205|5.73%|Steeljaw Snapper (43)|1665|[link](https://github.com/magey/classic-warrior/files/3311923/Vilius_Shield_Slam_205_skill_5.73_crit_40v43.txt)
 
-**Antlered Courser**
+**<sup>\* Corrected -3% in total summary below due to [Berserker Stance bug](https://github.com/magey/classic-warrior/issues/17) being present while recording</sup>**
+
+**Vilius vs. Antlered Courser**
 * Hit: **26.95% ±2.30%** (401)
 * Crit: **1.75% ±0.68%** (26)
 * Miss: **6.18% ±1.25%** (92)
@@ -291,7 +295,7 @@ Towneh#2626 (40)|Warrior|205/205|10.89%|Steeljaw Snapper (43)|3424|[link](https:
 * Glancing: **39.65% ±2.54%** (590)
 * Glance Reduction: **~15.25%**
 
-**Giant Yeti**
+**Towneh vs. Giant Yeti**
 * Hit: **25.79% ±2.41%** (341)
 * Crit: **2.04% ±0.78%** (27)
 * Miss: **7.03% ±1.41%** (93)
@@ -301,7 +305,7 @@ Towneh#2626 (40)|Warrior|205/205|10.89%|Steeljaw Snapper (43)|3424|[link](https:
 * Glancing: **39.64% ±2.69%** (524)
 * Glance Reduction: **~14.62%**
 
-**Fleshripper**
+**magey vs. Fleshripper**
 * Hit: **22.17% ±2.35%** (278)
 * Crit: **7.50% ±1.49%** (94)
 * Miss: **5.90% ±1.33%** (74)
@@ -311,9 +315,9 @@ Towneh#2626 (40)|Warrior|205/205|10.89%|Steeljaw Snapper (43)|3424|[link](https:
 * Glancing: **41.23% ±2.78%** (517)
 * Glance Reduction: **~14.26%**
 
-**Grimtotem Shaman, Longtooth Howler**
+**Puffymuffins vs. Grimtotem Shaman, Longtooth Howler**
 * Hit: **15.02% ±1.45%** (366)
-* Crit: **12.68% ±1.35%** (309) (possible beta bug - currently under investigation)
+* Crit: **12.68% ±1.35%** (309)
 * Miss: **6.20% ±0.98%** (151)
 * Parry: **13.34% ±1.38%** (325)
 * Dodge: **7.02% ±1.03%** (171)
@@ -321,7 +325,7 @@ Towneh#2626 (40)|Warrior|205/205|10.89%|Steeljaw Snapper (43)|3424|[link](https:
 * Glancing: **41.08% ±1.99%** (1001)
 * Glance Reduction: **~14.97%**
 
-**Steeljaw Snapper**
+**Towneh vs. Steeljaw Snapper<sup>1</sup>**
 * Hit: **23.04% ±1.44%** (789)
 * Crit: **4.99% ±0.74%** (171)
 * Miss: **5.23% ±0.76%** (179)
@@ -331,12 +335,32 @@ Towneh#2626 (40)|Warrior|205/205|10.89%|Steeljaw Snapper (43)|3424|[link](https:
 * Glancing: **40.95% ±1.68%** (1402)
 * Glance Reduction: **~15.05%**
 
-**Totals (10.90% crit chance, 10.16% corrected for possible beta bug - currently under investigation)**
-* Hit: **21.91% ±0.83%** (2175)
-* Crit: **6.32% ±0.49%** (627)
-* Miss: **5.93% ±0.47%** (589)
-* Parry: **13.75% ±0.69%** (1365)
-* Dodge: **6.24% ±0.49%** (619)
-* Block: **5.20% ±0.45%** (516)
-* Glancing: **40.64% ±0.99%** (4034)
-* Glance Reduction: **~15.35%**
+**Towneh vs. Steeljaw Snapper<sup>2</sup>**
+* Hit: **20.73% ±1.39%** (710)
+* Crit: **8.38% ±0.95%** (287)
+* Miss: **5.69% ±0.79%** (195)
+* Parry: **13.26% ±1.16%** (454)
+* Dodge: **6.13% ±0.82%** (210)
+* Block: **5.02% ±0.75%** (172)
+* Glancing: **40.79% ±1.68%** (1397)
+* Glance Reduction: **~14.97%**
+
+**Vilius vs. Steeljaw Snapper**
+* Hit: **27.51% ±2.19%** (458)
+* Crit: **3.06% ±0.84%** (51)
+* Miss: **6.49% ±1.21%** (108)
+* Parry: **13.75% ±1.69%** (229)
+* Dodge: **5.65% ±1.13%** (94)
+* Block: **4.56% ±1.02%** (76)
+* Glancing: **38.98% ±2.39%** (649)
+* Glance Reduction: **~15.20%**
+
+**Totals (9.87% crit chance)**
+* Hit: **22.26% ±0.68%** (3343)
+* Crit: **6.43% ±0.40%** (965)
+* Miss: **5.94% ±0.39%** (892)
+* Parry: **13.64% ±0.56%** (2048)
+* Dodge: **6.15% ±0.39%** (923)
+* Block: **5.09% ±0.36%** (764)
+* Glancing: **40.49% ±0.80%** (6080)
+* Glance Reduction: **~15.16%**
