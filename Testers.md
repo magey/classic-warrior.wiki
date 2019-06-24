@@ -1,8 +1,11 @@
 
-Player | Realm | Faction | Race | Class | Level
-:---:|:---:|:---:|:---:|:---:|:---:
-Towneh#2626|PvP|Horde|Orc|Warrior|40
-Vilius#7683|PvE|Horde|Orc|Warrior|40
-Trevor#7325|PvP|Horde|Orc|Warrior|40
-dmzor#3092|PvP|Alliance|Human|Paladin|40?
-Pyte#9182|PvE|Horde|Orc|Warrior|40
+Player | Discord | Realm | Faction | Race | Class | Level
+:---:|:---:|:---:|:---:|:---:|:---:|:---:
+Towneh|Towneh#2626|PvP|Horde|Orc|Warrior|40
+Vilius|Vilius#7683|PvE|Horde|Orc|Warrior|40
+Puffymuffins|Trevor#7325|PvP|Horde|Orc|Warrior|40
+dmzor|dmzor#3092|PvP|Alliance|Human|Paladin|?
+insec|insec#4963|?|?|?|?|?
+Pyte|Pyte#9182|PvE|Horde|Orc|Warrior|40
+Pyte|Pyte#9182|PvP|Alliance|Human|Priest|?
+
