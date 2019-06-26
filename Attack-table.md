@@ -141,7 +141,10 @@ Beaza's crit chance formulas can be summarized as follows:
 If the target is a mob and attack rating minus defense is less than 0:
     CritChance = PlayerCrit + (MIN(PlayerLevel*5,PlayerSkill) - TargetLevel*5) * 0.2%
 
-If the target is not a mob or the rating difference is above or equal to 0:
+If the target is a mob and attack rating minus defense is above or equal to 0:
+    CritChance = PlayerCrit + (MIN(PlayerLevel*5,PlayerSkill) - TargetLevel*5) * 0.04%
+
+If the target is a player:
     CritChance = PlayerCrit + (PlayerSkill - TargetLevel*5) * 0.04%
 ```
 
