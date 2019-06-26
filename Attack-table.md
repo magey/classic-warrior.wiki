@@ -138,7 +138,7 @@ This means you still have -3% suppression `(300-315)*0.2%` to your critical stri
 Beaza's crit chance formulas can be summarized as follows:
 
 ```
-BaseAttackRating = PlayerLevel*5
+BaseAttackRating = MIN(PlayerLevel*5, AttackRating)
 
 If the target is a mob and BaseAttackRating minus TargetDefense is less than 0:
     CritChance = PlayerCrit + (BaseAttackRating - TargetDefense) * 0.2%
