@@ -1,7 +1,7 @@
 First, thank you for taking the time & effort to help contribute.
 
 ## Current tests of interest
-* Chain-casting Slam with Windfury Totem using a variable number of points into Improved Slam to test at what cast time reduction the WF extra attack can go off between the casts
+* Battle Shout threat generation on a variable number of party members
 * Bloodthirst/Shield Slam vs. +3 levels mobs with 5 bonus weapon skill and no hit from gear/talents
 * Sweeping Strikes + Whirlwind interaction *without* Windfury Totem. Gather 4 mobs, get enough rage, face away from the mobs so your auto attack doesn't interfere with the testing, wait like 1-2 sec, cast SS and then WW.
 * White melee attacks vs. +3 levels mobs with:
