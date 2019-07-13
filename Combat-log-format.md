@@ -22,18 +22,18 @@
 | 10    | ownerGUID<sup>*</sup>    | Unique ID of owner (in case of pet, etc.)                   |
 | 11    | currentHP <sup>*</sup>   | Unit current HP                                             |
 | 12    | maxHP<sup>*</sup>        | Unit max HP                                                 |
-| 13    | unknown<sup>*</sup>      |                                                             |
-| 14    | unknown<sup>*</sup>      |                                                             |
+| 13    | attackPower<sup>*</sup>  | Unit attack power, values seem off for classic              |
+| 14    | spellPower<sup>*</sup>   | Unit spell power, values seem off for classic               |
 | 15    | armor<sup>*</sup>        | Unit armor                                                  |
-| 16    | powerType<sup>*</sup>    | 0 - Mana, 1 - Rage, 2 - Focus, 3 - Energy                   |
+| 16    | powerType<sup>*</sup>    | Unit power type, see https://wow.gamepedia.com/Enum_Unit.PowerType|
 | 17    | currentPower<sup>*</sup> | Unit current power                                          |
 | 18    | maxPower<sup>*</sup>     | Unit max power                                              |
-| 19    | unknown<sup>*</sup>      |                                                             |
-| 20    | unknown<sup>*</sup>      |                                                             |
-| 21    | unknown<sup>*</sup>      |                                                             |
-| 22    | unknown                  | Seems to be present without advanced logging as well        |
-| 23    | unknown<sup>*</sup>      |                                                             |
-| 24    | unitLevel<sup>*</sup>    | Seems to only make sense when the extra info unit is an NPC |
+| 19    | powerCost<sup>*</sup>    | Not relevant for normal melee swings                        |
+| 20    | positionX<sup>*</sup>    | Unit X position                                             |
+| 21    | positionY<sup>*</sup>    | Unit Y position                                             |
+| 22    | uiMmapID                 | Map ID, see https://wow.gamepedia.com/UiMapID               |
+| 23    | facing<sup>*</sup>       | Unit facing direction in the [0, 2π] range                  |
+| 24    | level<sup>*</sup>        | Seems to only make sense when the extra info unit is an NPC |
 | 25    | amount                   | Mitigated damage amount                                     |
 | 26    | rawAmount                | Raw damage amount (pre-armor, etc.)                         |
 | 27    | overkill                 | Overkill amount                                             |
