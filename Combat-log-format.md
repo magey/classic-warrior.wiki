@@ -28,9 +28,9 @@
 | 16    | powerType<sup>*</sup>    | 0 - Mana, 1 - Rage, 2 - Focus, 3 - Energy                   |
 | 17    | currentPower<sup>*</sup> | Unit current power                                          |
 | 18    | maxPower<sup>*</sup>     | Unit max power                                              |
-| 19    | unitPositionX<sup>*</sup>| Unit's X axis position?                                     |
-| 20    | unitPositionY<sup>*</sup>| Unit's Y axis position?                                     |
-| 21    | unitPositionZ<sup>*</sup>| Unit's Z axis position?                                     |
+| 19    | unknown                  |                                                             |
+| 20    | unknown                  |                                                             |
+| 21    | unknown                  |                                                             |
 | 22    | unknown                  | Seems to be present without advanced logging as well        |
 | 23    | unknown<sup>*</sup>      |                                                             |
 | 24    | unitLevel<sup>*</sup>    | Seems to only make sense when the extra info unit is an NPC |
