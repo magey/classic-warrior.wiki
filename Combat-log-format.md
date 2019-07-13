@@ -25,7 +25,7 @@
 | 13    | unknown<sup>*</sup>      |                                                             |
 | 14    | unknown<sup>*</sup>      |                                                             |
 | 15    | armor<sup>*</sup>        | Unit armor                                                  |
-| 16    | powerType<sup>*</sup>    | 0 - Mana, 1 - No power (?), 2 - Rage, 3 - Energy            |
+| 16    | powerType<sup>*</sup>    | 0 - Mana, 1 - Rage, 2 - ?, 3 - Energy                       |
 | 17    | currentPower<sup>*</sup> | Unit current power                                          |
 | 18    | maxPower<sup>*</sup>     | Unit max power                                              |
 | 19    | unknown<sup>*</sup>      |                                                             |
