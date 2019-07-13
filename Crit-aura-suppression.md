@@ -33,4 +33,4 @@ Table above charted below (Y axis is suppression, X axis is aura crit):
 ***
 
 ## Observations
-* Weighted average by number of attacks for all suppression results (without including the 1% aura crit tests which seem to be suppressed entirely) gives **~%4.84** average suppression, meaning the suppression to aura crit is likely around ~1.8%.
+* Weighted average by number of attacks for all suppression results (without including the 1% aura crit tests which seem to be suppressed entirely) gives **~%4.84** average suppression, meaning the suppression to aura crit is likely around **~1.8%**.
