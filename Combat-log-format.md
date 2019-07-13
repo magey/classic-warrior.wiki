@@ -25,7 +25,7 @@
 | 13    | attackPower<sup>*</sup>  | Unit attack power, values seem off for classic              |
 | 14    | spellPower<sup>*</sup>   | Unit spell power, values seem off for classic               |
 | 15    | armor<sup>*</sup>        | Unit armor                                                  |
-| 16    | powerType<sup>*</sup>    | Unit power type, see https://wow.gamepedia.com/Enum_Unit.PowerType|
+| 16    | powerType<sup>*</sup>    | Power type, see https://wow.gamepedia.com/Enum_Unit.PowerType|
 | 17    | currentPower<sup>*</sup> | Unit current power                                          |
 | 18    | maxPower<sup>*</sup>     | Unit max power                                              |
 | 19    | powerCost<sup>*</sup>    | Not relevant for normal melee swings                        |
