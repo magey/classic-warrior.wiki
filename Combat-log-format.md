@@ -28,9 +28,9 @@
 | 16    | powerType<sup>*</sup>    | 0 - Mana, 1 - Rage, 2 - Focus, 3 - Energy                   |
 | 17    | currentPower<sup>*</sup> | Unit current power                                          |
 | 18    | maxPower<sup>*</sup>     | Unit max power                                              |
-| 19    | unknown                  |                                                             |
-| 20    | unknown                  |                                                             |
-| 21    | unknown                  |                                                             |
+| 19    | unknown<sup>*</sup>      |                                                             |
+| 20    | unknown<sup>*</sup>      |                                                             |
+| 21    | unknown<sup>*</sup>      |                                                             |
 | 22    | unknown                  | Seems to be present without advanced logging as well        |
 | 23    | unknown<sup>*</sup>      |                                                             |
 | 24    | unitLevel<sup>*</sup>    | Seems to only make sense when the extra info unit is an NPC |
