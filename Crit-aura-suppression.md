@@ -1,5 +1,6 @@
 ## Notes
 
+* All tests done vs. +3 mobs of various levels
 * All calculations are for auto attacks (or Auto Shots in the Hunter test)
 * Base crit doesn't include bonus crit from weapon skill (if any) as that is inactive against mobs
 * Suppression is calculated as `(BaseCrit + AuraCrit) - MeasuredCrit` and includes the 3% suppression from weapon skill / defense difference
