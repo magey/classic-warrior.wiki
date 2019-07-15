@@ -31,7 +31,7 @@
 | 19    | powerCost<sup>*</sup>    | Not relevant for normal melee swings                        |
 | 20    | positionX<sup>*</sup>    | Unit X position                                             |
 | 21    | positionY<sup>*</sup>    | Unit Y position                                             |
-| 22    | uiMmapID                 | Map ID, see https://wow.gamepedia.com/UiMapID               |
+| 22    | uiMapID                 | Map ID, see https://wow.gamepedia.com/UiMapID                |
 | 23    | facing<sup>*</sup>       | Unit facing direction in the [0, 2π] range                  |
 | 24    | level<sup>*</sup>        | Seems to only make sense when the extra info unit is an NPC |
 | 25    | amount                   | Mitigated damage amount                                     |
