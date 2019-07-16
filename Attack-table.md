@@ -26,6 +26,9 @@ Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
 Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/32
 * There is some code in 1.12 that explicitly adds a modifier that causes the **first 1%** of +hit gained from talents or gear to be **ignored** against monsters with more than **10** Defense Skill above the attacking player’s Weapon Skill. This means that the so-called “hit cap” is in effect **9%** rather than **8%** for a player with 300 Weapon Skill fighting a level 63 monster with a Defense Skill of **315**. With a Weapon Skill of **305**, such as from Sword Specialization (Humans) or Axe Specialization (Orcs), this hit modifier is no longer in place against +3 level monsters, provided that you are using the appropriate weapon type to gain the passive bonus. Needless to say, this makes +Weapon Skill very good against raid-level monsters.
 
+Source: https://us.forums.blizzard.com/en/wow/t/bug-berserker-stance/196414/8
+* Modifiers to Critical Strike chance are reduced against enemies 3 levels higher than the player-character. There is a single modifier placed on total Critical Strike gained from auras that increase Crit chance.
+
 ## Work-in-progress results of our tests
 Note: these numbers are our current estimates and should be taken with a grain of salt; they can change when we get more data.
 
@@ -149,6 +152,10 @@ If the target is a mob and BaseAttackRating minus TargetDefense is above or equa
 If the target is a player:
     CritChance = PlayerCrit + (AttackRating - TargetDefense) * 0.04%
 ```
+
+In addition, when fighting +3 level mobs there's a flat modifier placed on your total crit chance gained from auras. Auras in this context are talents such as Cruelty or Axe Specialization, gear that directly gives crit % through `Equip:` effects, buffs that increase you crit chance like Songflower Serenade or Leader of the Pack, and consumables such as Elixir of the Mongoose. It does not include crit gained indirectly through Agility, neither base Agility or Agility from gear.
+
+While Blizzard only revealed the nature of this modifier but not its value, we've done [extensive research with upwards of 60K hits](https://github.com/magey/classic-warrior/wiki/Crit-aura-suppression) and concluded that the modifier is most likely a flat **1.8%** reduction to your crit chance gained from auras. If you don't have any crit from auras you are not affected by this, but still affected by the 3% suppression due to skill/defense difference mentioned above. Realistically, you will most likely have at least 2% crit from auras through one of the sources mentioned above even while leveling past level 10 (think 2/5 Cruelty) and certainly at level 60, putting your total suppression against +3 level mobs at **4.8%**.
 
 ## Test breakdown
 **Note:** all hits are white only
