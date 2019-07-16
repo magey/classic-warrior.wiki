@@ -2,7 +2,7 @@
 
 * All tests done vs. +3 mobs of various levels
 * All calculations are for auto attacks (or Auto Shots in the Hunter test)
-* Base crit doesn't include crit from bonus weapon skill (if any) since bonus weapon skill has no effect on your crit chance vs. mobs; [see here](https://github.com/magey/classic-warrior/wiki/Attack-table#critical-strike)
+* Base crit doesn't include crit from bonus weapon skill (if any) since bonus weapon skill has [no effect on your crit chance vs. mobs](https://github.com/magey/classic-warrior/wiki/Attack-table#critical-strike)
 * Suppression is calculated as `(BaseCrit + AuraCrit) - MeasuredCrit` and includes the 3% suppression from weapon skill / defense difference
 * It has been demonstrated by our hit table data that without any crit aura from talents/gear/buffs/etc. you only suffer the 3% suppression due to weapon skill / defense difference
 
