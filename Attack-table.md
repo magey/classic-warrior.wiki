@@ -9,7 +9,7 @@ Everything we know so far about attack tables in WoW Classic.
   * [Block](#block)
   * [Critical Strike](#critical-strike)
 - [Test breakdown](#test-breakdown)
-  * [Equal level target (n=5001)](#equal-level-target-n5001)
+  * [Equal level target (n=7044)](#equal-level-target-n7044)
   * [Target at +1 level (n=2000)](#target-at-1-level-n2000)
   * [Target at +2 levels (n=1999)](#target-at-2-levels-n1999)
   * [Target at +3 levels (n=31779)](#target-at-3-levels-n31779)
@@ -159,46 +159,28 @@ While Blizzard only revealed the nature of this modifier but not its value, we'v
 
 ## Test breakdown
 **Note:** all hits are white only
-### Equal level target (n=5001)
+### Equal level target (n=7044)
 
-Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
-:---:|:---:|:---:|:---:|:---:|:---:|:---:
-Vilius#7683 (20)|Warrior|100/100|4.49%|Zhevra Courser (20)|3988|[link](https://github.com/magey/classic-warrior/files/3221104/Vilius_weapon_skill_dagger_20v20.txt)
-dmzor#3092 (30)|Paladin|150/150|3.88%|Highland Strider (30)|1013|[link](https://github.com/magey/classic-warrior/files/3234451/dmzor_150_weapon_skill_30v30.txt)
+| Player (level) | Class | Spellbook Crit | Target (level) | Attacks | Log |
+|:-----------------:|:-------:|:--------------:|:---------------------:|:-------:|:---------------------------------------------------------------------------------------------------------------------------:|
+| Vilius (20) | Warrior | 4.49% | Zhevra Courser (20) | 3988 | [link](https://github.com/magey/classic-warrior/files/3221104/Vilius_weapon_skill_dagger_20v20.txt) |
+| dmzor (30) | Paladin | 3.88% | Highland Strider (30) | 1013 | [link](https://github.com/magey/classic-warrior/files/3234451/dmzor_150_weapon_skill_30v30.txt) |
+| Puffymuffins (40) | Warrior | 18.47% | Longtooth Runner (40) | 2043 | [link](https://github.com/magey/classic-warrior/files/3398867/Puffymuffins_Berserker_Stance_200_skill_18.47_crit_40v40.txt) |
 
-**Vilius vs. Zhevra Courser**
-* Crit: **4.39% ±0.65%** (175)
-* Miss: **5.49% ±0.72%** (219)
-* Parry: **5.12% ±0.70%** (204)
-* Dodge: **5.29% ±0.71%** (211)
-* Block: **4.59% ±0.66%** (183)
-* Glancing: **9.93% ±0.95%** (396)
-* Glance Reduction: **~3.98%**
-
-**dmzor vs. Highland Strider**
-* Hit: **64.66% ±3.00%** (655)
-* Crit: **4.34% ±1.28%** (44)
-* Miss: **5.23% ±1.40%** (53)
-* Parry: **4.94% ±1.36%** (50)
-* Dodge: **5.33% ±1.41%** (54)
-* Block: **6.02% ±1.49%** (61)
-* Glancing: **9.48% ±1.84%** (96)
-* Glance Reduction: **~4.50%**
-
-**Totals (4.37% crit chance)**
-* Hit: **65.09% ±1.35%** (3255)
-* Crit: **4.38% ±0.58%** (219)
-* Miss: **5.44% ±0.64%** (272)
-* Parry: **5.08% ±0.62%** (254)
-* Dodge: **5.30% ±0.63%** (265)
-* Block: **4.88% ±0.61%** (244)
-* Glancing: **9.84% ±0.84%** (492)
-* Glance Reduction: **~4.15%**
+**Weighted average by number of attacks (8.46% crit chance)**
+* Hit: **61.13% ±1.14%** (4306)
+* Crit: **8.21% ±0.64%** (578)
+* Miss: **5.20% ±0.52%** (366)
+* Parry: **4.97% ±0.51%** (350)
+* Dodge: **5.30% ±0.52%** (373)
+* Block: **5.11% ±0.51%** (360)
+* Glancing: **10.09% ±0.70%** (711)
+* Glance Reduction: **~5.03%**
 
 ### Target at +1 level (n=2000)
-Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
-:---:|:---:|:---:|:---:|:---:|:---:|:---:
-dmzor#3092 (30)|Paladin|150/150|3.88%|Snapjaw (31)|2000|[link](https://github.com/magey/classic-warrior/files/3244259/dmzor_150_weapon_skill_30v31.txt)
+Player (level) | Class | Spellboook Crit | Target (level) | Attacks | Log
+:---:|:---:|:---:|:---:|:---:|:---:
+dmzor (30)|Paladin|3.88%|Snapjaw (31)|2000|[link](https://github.com/magey/classic-warrior/files/3244259/dmzor_150_weapon_skill_30v31.txt)
 
 * Hit: **55.20% ±2.22%** (1104)
 * Crit: **2.25% ±0.66%** (45)
@@ -210,9 +192,9 @@ dmzor#3092 (30)|Paladin|150/150|3.88%|Snapjaw (31)|2000|[link](https://github.co
 * Glance Reduction: **~4.85%**
 
 ### Target at +2 levels (n=1999)
-Player (level) | Class | Skill | Crit | Target (level) | Attacks | Log
-:---:|:---:|:---:|:---:|:---:|:---:|:---:
-dmzor#3092 (30)|Paladin|150/150|3.88%|Mountain Lion (32)|1999|[link](https://github.com/magey/classic-warrior/files/3244207/dmzor_150_weapon_skill_30v32.txt)
+Player (level) | Class | Spellbook Crit | Target (level) | Attacks | Log
+:---:|:---:|:---:|:---:|:---:|:---:
+dmzor (30)|Paladin|3.88%|Mountain Lion (32)|1999|[link](https://github.com/magey/classic-warrior/files/3244207/dmzor_150_weapon_skill_30v32.txt)
 
 * Hit: **45.27% ±2.23%** (905)
 * Crit: **1.75% ±0.59%** (35)
