@@ -144,13 +144,13 @@ Beaza's crit chance formulas can be summarized as follows:
 BaseAttackRating = MIN(PlayerLevel*5, AttackRating)
 
 If the target is a mob and BaseAttackRating minus TargetDefense is less than 0:
-    CritChance = PlayerCrit + (BaseAttackRating - TargetDefense) * 0.2%
+    CritChance = AttackerCrit + (BaseAttackRating - TargetDefense) * 0.2%
 
 If the target is a mob and BaseAttackRating minus TargetDefense is above or equal to 0:
-    CritChance = PlayerCrit + (BaseAttackRating - TargetDefense) * 0.04%
+    CritChance = AttackerCrit+ (BaseAttackRating - TargetDefense) * 0.04%
 
 If the target is a player:
-    CritChance = PlayerCrit + (AttackRating - TargetDefense) * 0.04%
+    CritChance = AttackerCrit + (AttackRating - TargetDefense) * 0.04%
 ```
 
 In addition, when fighting +3 level mobs there's a flat modifier placed on your total crit chance gained from auras. Auras in this context are talents such as Cruelty or Axe Specialization, gear that directly gives crit % through `Equip:` effects, buffs that increase you crit chance like Songflower Serenade or Leader of the Pack, and consumables such as Elixir of the Mongoose. It does not include crit gained indirectly through Agility, neither base Agility or Agility from gear.
