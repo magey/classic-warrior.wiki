@@ -78,21 +78,21 @@ Average Reduction: (high + low) / 2
 ```
 
 ### Weapon Skill
-Our testing so far agrees with Beaza's formulas for the data points we have, but we're still missing a lot of data points to verify the entire range. The following table uses these formulas to fill in the missing values of glancing damage penalty and miss chance:
+Our testing so far agrees with Beaza's formulas for the data points we have, but we're still missing a lot of data points to verify the entire range. The following table uses these formulas to fill in the missing values of glancing damage penalty and miss chance, and our measured values in parentheses where available:
 
 ΔDefense/Skill|Glancing penalty|Miss chance|Hit cap
 :---:|:---:|:---:|:---:
-15|35%|8.0%|9.0%
+15|35% (~35.12)|8.0%|9.0%
 14|31%|7.8%|8.8%
-13|27%|7.6%|8.6%
-12|23%|7.4%|8.4%
+13|27% (~26.74%)|7.6%|8.6%
+12|23% (~22.72%)|7.4%|8.4%
 11|19%|7.2%|8.2%
-10|15%|6.0%|6.0%
+10|15% (~14.82%) |6.0%|6.0%
 9|11%|5.9%|5.9%
 8|7%|5.8%|5.8%
-7|5%|5.7%|5.7%
+7|5% (~5.12%)|5.7%|5.7%
 6|5%|5.6%|5.6%
-5|5%|5.5%|5.5%
+5|5% (~4.96%)|5.5%|5.5%
 4|5%|5.4%|5.4%
 3|5%|5.3%|5.3%
 2|5%|5.2%|5.2%
