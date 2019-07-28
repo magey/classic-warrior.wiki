@@ -147,7 +147,7 @@ If the target is a mob and BaseAttackRating minus TargetDefense is less than 0:
     CritChance = AttackerCrit + (BaseAttackRating - TargetDefense) * 0.2%
 
 If the target is a mob and BaseAttackRating minus TargetDefense is above or equal to 0:
-    CritChance = AttackerCrit+ (BaseAttackRating - TargetDefense) * 0.04%
+    CritChance = AttackerCrit + (BaseAttackRating - TargetDefense) * 0.04%
 
 If the target is a player:
     CritChance = AttackerCrit + (AttackRating - TargetDefense) * 0.04%
