@@ -102,7 +102,7 @@ With regards to spell batching, healing is treated much like damaging spells wit
 6/6 15:27:30.846  SPELL_HEAL (Healing Wave, Colty)
 ```
 
-Here we can see Roska starting to cast a Healing Wave on himself at `15:27:23.246` with the `SPELL_CAST_START` message, which completes 2.5 seconds later and immediately heals him at `15:27:25.746`; we can see the `SPELL_HEAL` and `SPELL_CAST_SUCCESS` happening at the same timestamp. He then starts casting another Healing Wave right away on Vannock, which suffers no loss of casting time thanks to the spell queue system. The heal on Vannock finishes its cast at `15:27:28.246` and Roska being casting another heal on Colty, but the effects of the heal on Vannock are not applied until the next batch window at `15:27:28.413` noted by the SPELL_HEAL message. The same thing happens with the heal cast on Colty which finishes at `15:27:30.746` but is only applied at `15:27:30.846`.
+Here we can see Roska starting to cast a Healing Wave on himself at `15:27:23.246` with the `SPELL_CAST_START` message, which completes 2.5 seconds later and immediately heals him at `15:27:25.746`; we can see the `SPELL_HEAL` and `SPELL_CAST_SUCCESS` happening at the same timestamp. He then starts casting another Healing Wave right away on Vannock, which doesn't suffer any delay due to lag thanks to the spell queue system. The heal on Vannock finishes its cast at `15:27:28.246` and Roska being casting another heal on Colty, but the effects of the heal on Vannock are not applied until the next batch window at `15:27:28.413` noted by the SPELL_HEAL message. The same thing happens with the heal cast on Colty which finishes at `15:27:30.746` but is only applied at `15:27:30.846`.
 
 ### Buffing
 
@@ -120,6 +120,3 @@ When you buff yourself the buff is applied instantly, however when you buff othe
 ```
 
 This log excerpt begins with Skit auto attacking the Scarlet Guardsman. Shortly after, Vannock decides to cast Battle Shout and as can be seen the buff is applied to him immediately. The next batch processing occurs at `15:25:35.515` where we can see several actions taking place: Skit's auto attack swing lands which causes the Scarlet Guardsman to die from the damage, and the Battle Shout cast by Vannock earlier is finally applied to the other party members.
-
-
-
