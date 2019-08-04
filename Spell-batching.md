@@ -86,6 +86,24 @@ Plain old spells with a cast time are similar overall in their sequence of event
 
 In this log sample we can see Frostbolt starting to be cast (`SPELL_CAST_START`) and the cast finishing ~3 seconds later (`SPELL_CAST_SUCCESS`). One interesting thing to note is that Frostbolt is being chain cast here, and because of the spell queue mechanism present in the modern client the caster does not lose any casting time due to lag; you can see the second cast of Frostbolt starting immediately when the first cast finishes at `12:20:18.496`. The actual damage and slow debuff from the first cast are applied at the edge of the batch window which occurs at `12:20:18.921` (after the second cast starts) as we can see by the `SPELL_AURA_APPLIED` and `SPELL_DAMAGE` messages. The damage and slow debuff from the second cast are applied during the batch processing which occurs at `12:20:21.643`.
 
+### Healing
+
+With regards to spell batching, healing is treated much like damaging spells with a cast time. Note that healing yourself happens instantly, but the effects of healing others are delayed until the next batch processing window occurs. Example:
+
+```
+6/6 15:27:23.246  SPELL_CAST_START (Healing Wave)
+6/6 15:27:25.746  SPELL_HEAL (Healing Wave, Roska)
+6/6 15:27:25.746  SPELL_CAST_SUCCESS (Healing Wave, Roska)
+6/6 15:27:25.746  SPELL_CAST_START (Healing Wave)
+6/6 15:27:28.246  SPELL_CAST_SUCCESS (Healing Wave, Vannock)
+6/6 15:27:28.246  SPELL_CAST_START (Healing Wave)
+6/6 15:27:28.413  SPELL_HEAL (Healing Wave, Vannock)
+6/6 15:27:30.746  SPELL_CAST_SUCCESS (Healing Wave, Colty)
+6/6 15:27:30.846  SPELL_HEAL (Healing Wave, Colty)
+```
+
+Here we can see Roska starting to cast a Healing Wave on himself at `15:27:23.246` with the `SPELL_CAST_START` message, which completes 2.5 seconds later and immediately heals him at `15:27:25.746`; we can see the `SPELL_HEAL` and `SPELL_CAST_SUCCESS` happening at the same timestamp. He then starts casting another Healing Wave right away on Vannock, which suffers no loss of casting time thanks to the spell queue system. The heal on Vannock finishes its cast at `15:27:28.246` and Roska being casting another heal on Colty, but the effects of the heal on Vannock are not applied until the next batch window at `15:27:28.413` noted by the SPELL_HEAL message. The same thing happens with the heal cast on Colty which finishes at `15:27:30.746` but is only applied at `15:27:30.846`.
+
 ### Buffing
 
 When you buff yourself the buff is applied instantly, however when you buff other people the buff will only be applied on them in the next batch window. Example:
@@ -102,3 +120,6 @@ When you buff yourself the buff is applied instantly, however when you buff othe
 ```
 
 This log excerpt begins with Skit auto attacking the Scarlet Guardsman. Shortly after, Vannock decides to cast Battle Shout and as can be seen the buff is applied to him immediately. The next batch processing occurs at `15:25:35.515` where we can see several actions taking place: Skit's auto attack swing lands which causes the Scarlet Guardsman to die from the damage, and the Battle Shout cast by Vannock earlier is finally applied to the other party members.
+
+
+
