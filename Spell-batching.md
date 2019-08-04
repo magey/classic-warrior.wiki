@@ -65,7 +65,7 @@ Instant cast spells are handled much like instant melee attacks, which makes sen
 7/12 19:22:10.268  SPELL_DAMAGE (Son of Flame, 39 damage, 117 resisted)
 ```
 
-Here we can a poor soul trying to cast Arcane Explosion on a bunch of Sons of Flame. His first cast is fully resisted by all of them which we can tell by the `SPELL_MISSED` messages immediately following the `SPELL_CAST_SUCCESS` (same timestamp). He then attempts a second cast and doesn't fare all that better; this cast is fully resisted by 3 of them and the 4th one receives 39 damage. We can see the `SPELL_DAMAGE` event has a different timestamp than the `SPELL_CAST_SUCCESS` and `SPELL_MISSED` events; this is spell batching at work.
+Here we can see a poor soul trying to cast Arcane Explosion on a bunch of Sons of Flame. His first cast is fully resisted by all of them which we can tell by the `SPELL_MISSED` messages immediately following the `SPELL_CAST_SUCCESS` (same timestamp). He then attempts a second cast and doesn't fare all that better; this cast is fully resisted by 3 of them and the 4th one receives 39 damage. We can see the `SPELL_DAMAGE` event has a different timestamp than the `SPELL_CAST_SUCCESS` and `SPELL_MISSED` events; this is spell batching at work.
 
 ### Buffing
 
