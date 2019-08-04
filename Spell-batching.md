@@ -69,7 +69,7 @@ Here we can a poor soul trying to cast Arcane Explosion on a bunch of Sons of Fl
 
 ### Buffing
 
-When you buff yourself the buff is applied instantly, however when you buff other people the buff will only be applied to them on the next batch window. Example:
+When you buff yourself the buff is applied instantly, however when you buff other people the buff will only be applied on them in the next batch window. Example:
 
 ```
 6/6 15:25:35.353  SWING_DAMAGE (Skit-ClassicBetaPvP, Scarlet Guardsman)
