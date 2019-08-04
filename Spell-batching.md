@@ -1,3 +1,12 @@
+- [Official statements from Blizzard](#official-statements-from-blizzard)
+- [Observations from the beta](#observations-from-the-beta)
+  * [Auto attacks](#auto-attacks)
+  * [Instant melee attacks](#instant-melee-attacks)
+  * [Instant cast spells](#instant-cast-spells)
+  * [Spells with a cast time](#spells-with-a-cast-time)
+  * [Healing](#healing)
+  * [Buffing](#buffing)
+
 ## Official statements from Blizzard
 Source: https://web.archive.org/web/20140619092137/us.battle.net/wow/en/forum/topic/13087818929?page=6#114
 
