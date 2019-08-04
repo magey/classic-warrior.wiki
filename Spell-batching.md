@@ -47,3 +47,39 @@ When your Hamstring passes the attack table roll and is about to hit the target 
 ```
 
 Here we can see the attacker attempting to use Hamstring and getting parried by the target; `SPELL_CAST_SUCCESS` immediately followed by `SPELL_MISSED`. He then uses Hamstring again 1.5s later (GCD) and this time it connects. He also happens to auto attack at this time as we can see by the `SWING_DAMAGE` message. The application of the Hamstring damage and slow and the auto attack damage all happen at the edge of the batch window which occurs at `11:33:26.200`.
+
+### Instant cast spells
+Instant cast spells are handled much like instant melee attacks, which makes sense since instant melee attacks are really spells with a physical school where the server tries its best to make them appear like regular melee attacks. The sequence of events that happens when using an instant cast spell such as Fire Blast or Arcane Explosion is nearly identical to the one described for Hamstring above, only instead of the melee attack table the spell hit table is used and damage calculations use bonus spell damage and target resists. Example:
+
+```
+7/12 19:22:08.258  SPELL_CAST_SUCCESS (Forpex-ClassicBetaPvP, Arcane Explosion)
+7/12 19:22:08.258  SPELL_MISSED (Son of Flame, Resist)
+7/12 19:22:08.258  SPELL_MISSED (Son of Flame, Resist)
+7/12 19:22:08.258  SPELL_MISSED (Son of Flame, Resist)
+7/12 19:22:08.258  SPELL_MISSED (Son of Flame, Resist)
+7/12 19:22:08.258  SPELL_MISSED (Son of Flame, Resist)
+7/12 19:22:09.887  SPELL_CAST_SUCCESS (Forpex-ClassicBetaPvP, Arcane Explosion)
+7/12 19:22:09.887  SPELL_MISSED (Son of Flame, Resist)
+7/12 19:22:09.887  SPELL_MISSED (Son of Flame, Resist)
+7/12 19:22:09.887  SPELL_MISSED (Son of Flame, Resist)
+7/12 19:22:10.268  SPELL_DAMAGE (Son of Flame, 39 damage, 117 resisted)
+```
+
+Here we can see poor Forpex trying to cast Arcane Explosion on a bunch of Sons of Flame. His first cast is fully resisted by all of them which we can tell by the `SPELL_MISSED` messages immediately following the `SPELL_CAST_SUCCESS` (same timestamp). He then attempts a second cast and doesn't all that better; this cast is fully resisted by 3 of them and the 4th one receives 39 damage. We can see the `SPELL_DAMAGE` event has a different timestamp than the SPELL_CAST_SUCCESS and SPELL_MISSED events; this is spell batching at work.
+
+### Buffing
+
+When you buff yourself the buff is applied instantly, however when you buff other people the buff will only be applied to them on the next batch window. Example:
+
+```
+6/6 15:25:35.353  SWING_DAMAGE (Skit-ClassicBetaPvP, Scarlet Guardsman)
+6/6 15:25:35.403  SPELL_AURA_APPLIED (Vannock-ClassicBetaPvP, Battle Shout)
+6/6 15:25:35.403  SPELL_CAST_SUCCESS (Vannock-ClassicBetaPvP, Battle Shout)
+6/6 15:25:35.515  PARTY_KILL (Skit-ClassicBetaPvP, Scarlet Guardsman)
+6/6 15:25:35.515  SWING_DAMAGE_LANDED (Skit-ClassicBetaPvP, Scarlet Guardsman)
+6/6 15:25:35.515  SPELL_AURA_APPLIED (Colty-ClassicBetaPvP, Battle Shout)
+6/6 15:25:35.515  SPELL_AURA_APPLIED (Skit-ClassicBetaPvP, Battle Shout)
+6/6 15:25:35.515  SPELL_AURA_APPLIED (Puffymuffins-ClassicBetaPvP, Battle Shout)
+```
+
+This log excerpt begins with Skit auto attacking the Scarlet Guardsman. Shortly after, Vannock decides to cast Battle Shout and as can be seen the buff is applied to him immediately. The next batch processing occurs at `15:25:35.515` where we can see several actions taking place: Skit's auto attack swing lands which causes the Scarlet Guardsman to die from the damage, and the Battle Shout cast by Vannock earlier is finally applied to the other party members.
