@@ -10,7 +10,7 @@ Source: https://eu.forums.blizzard.com/en/wow/t/spell-batching-in-classic/39542
 ## Observations from the beta
 The key takeaway from Blizzard's statements regarding spell batching is "**Any action that one unit takes on another different unit used to be processed in batches every 400ms**". What does this mean in practice? first of all it means that any action that you take on yourself (healing yourself, buffing yourself, etc.) is instant; only actions taken on other units, be it players or mobs, are batched.
 
-It's important to note that only the application of damage or healing and buffs/debuffs resulting from a cast or use of an ability are delayed until the next batch processing window; the calculations which determine if the attack hit or miss and the amount of damage it will hit for happen **immediately** when the ability is used or when the cast finishes, and the client can immediately start casting another spell or use another ability before the damage of the previous one has even been applied (you can find an example of this below involving Frostbolt).
+It's important to note that only the application of damage or healing and buffs/debuffs resulting from a cast or use of an ability are delayed until the next batch processing window; the calculations which determine if the attack hit or miss and the amount of damage it will hit for happen **immediately** when the ability is used or when the cast finishes, and the player can immediately start casting another spell or use another ability before the damage of the previous one has even been applied (you can find an example of this below involving Frostbolt).
 
 
 ### Auto attacks
