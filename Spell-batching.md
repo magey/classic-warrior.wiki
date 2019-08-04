@@ -67,6 +67,22 @@ Instant cast spells are handled much like instant melee attacks, which makes sen
 
 Here we can see a poor soul trying to cast Arcane Explosion on a bunch of Sons of Flame. His first cast is fully resisted by all of them which we can tell by the `SPELL_MISSED` messages immediately following the `SPELL_CAST_SUCCESS` (same timestamp). He then attempts a second cast and doesn't fare all that better; this cast is fully resisted by 3 of them and the 4th one receives 39 damage. We can see the `SPELL_DAMAGE` event has a different timestamp than the `SPELL_CAST_SUCCESS` and `SPELL_MISSED` events; this is spell batching at work.
 
+### Spells with a cast time
+Plain old spells with a cast time are similar overall in the sequence of events with instant melee attacks and instant cast spells, but they have the addition of the `SPELL_CAST_START` message which is sent when the server approves the client's request to cast the spell (for example, having enough mana). When the spell finishes casting the `SPELL_CAST_SUCCESS` message is sent and from here on out it behaves like the attacks above do. Example:
+
+```
+6/15 12:20:15.508  SPELL_CAST_START (Frostbolt)
+6/15 12:20:18.496  SPELL_CAST_SUCCESS (Frostbolt)
+6/15 12:20:18.496  SPELL_CAST_START (Frostbolt)
+6/15 12:20:18.921  SPELL_AURA_APPLIED (Frostbolt slow debuff applied to target)
+6/15 12:20:18.921  SPELL_DAMAGE (Frostbolt damaged target)
+6/15 12:20:21.515  SPELL_CAST_SUCCESS (Frostbolt)
+6/15 12:20:21.643  SPELL_AURA_REFRESH (Frostbolt slow debuff refreshed on target)
+6/15 12:20:21.643  SPELL_DAMAGE (Frostbolt damaged target)
+```
+
+In this log sample we can see Frostbolt starting to be cast (`SPELL_CAST_START`) and the cast finishing ~3 seconds later (`SPELL_CAST_SUCCESS`). One interesting thing to note is that Frostbolt is being chain cast here, and because of the spell queue mechanism present in the modern client the caster does not lose any casting time due to lag; you can see the second cast of Frostbolt starting immediately when the first cast finishes at `12:20:18.496`. The actual damage and slow debuff from the first cast are applied at the edge of the batch window which occurs at `12:20:18.921` (after the second cast starts) as we can see by the `SPELL_AURA_APPLIED` and `SPELL_DAMAGE` messages. The damage and slow debuff from the second cast are applied during the batch processing which occurs at `12:20:21.643`.
+
 ### Buffing
 
 When you buff yourself the buff is applied instantly, however when you buff other people the buff will only be applied on them in the next batch window. Example:
