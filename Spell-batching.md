@@ -134,9 +134,9 @@ This log excerpt begins with Skit auto attacking the Scarlet Guardsman. Shortly 
 ## Illustration
 ![batching](https://user-images.githubusercontent.com/44882404/62431053-ac611b80-b72c-11e9-904c-982e750599d2.jpg)
 
-In this awesome infographic made by Beanna we see a Warrior swinging a 2.90 speed weapon and using various abilities. The sequence of events helps illustrate batching interactions as described in the section above:
+In this awesome infographic made by Beanna (right-click and open in new tab to see in full resolution) we see a Warrior swinging a 2.90 speed weapon and using various abilities. The sequence of events helps illustrate batching interactions as described in the section above:
 
-* The warrior swings his weapon at time 0 (`SWING_DAMAGE`) but the actual damage from his auto attack doesn't land until the next batch window ('SWING_DAMAGE_LANDED`).
+* The warrior swings his weapon at time 0 (`SWING_DAMAGE`) but the actual damage from his auto attack doesn't land until the next batch window (`SWING_DAMAGE_LANDED`).
 * Later, more than halfway into the batch window, he uses Hamstring (`SPELL_CAST_SUCCESS`) which doesn't apply its slow and damage components until the next batch window.
 * While the GCD triggered by Hamstring is cooling, the Warrior queues an Heroic Strike.
 * When the GCD is done cooling he uses Bloodthirst, which applies its damage component at the next batch window.
