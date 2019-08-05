@@ -20,7 +20,7 @@ Source: https://eu.forums.blizzard.com/en/wow/t/spell-batching-in-classic/39542
 ## Observations from the beta
 The key takeaway from Blizzard's statements regarding spell batching is "**Any action that one unit takes on another different unit used to be processed in batches every 400ms**". What does this mean in practice? first of all it means that any action that you take on yourself (healing yourself, buffing yourself, etc.) is instant; only actions taken on other units, be it players or mobs, are batched.
 
-It's important to note that only the application of damage or healing and buffs/debuffs resulting from an attack, cast or use of an ability are delayed until the next batch processing window; the calculations which determine if the attack hit or miss, if it triggered any procs and the amount of damage it will deal happen **immediately** when the ability is used or when the cast finishes, and the player can immediately start casting another spell or use another ability before the damage of the previous one has even been applied (you can find an example of this below involving Frostbolt).
+It's important to note that only the application of damage or healing and buffs/debuffs resulting from an attack, cast or use of an ability are delayed until the next batch processing window; the calculations which determine if the attack hit or miss, if it triggered any procs and the amount of damage it will deal happen **immediately** when the cast finishes, and the player can immediately start casting another spell or use another ability before the damage of the previous one has even been applied (you can find an example of this below involving Frostbolt).
 
 
 ### Auto attacks
@@ -43,7 +43,7 @@ When you're auto attacking a target the combat log will show you a `SWING_DAMAGE
 If you look at the time difference between the different `SWING_DAMAGE` and `SWING_MISSED` messages you will see they align with a 3.6 weapon swing timer.
 
 ### Instant melee attacks
-Lets use a Hamstring as an example. When you use Hamstring the server checks the requirements for using the skill (having enough rage, having a weapon equipped, etc.), and if the requirement check is not passed a `SPELL_CAST_FAILED` event will show up in the combat log detailing the reason why.
+Lets use a Hamstring as an example. When you cast Hamstring the server checks the requirements for using the skill (having enough rage, having a weapon equipped, etc.), and if the requirement check is not passed a `SPELL_CAST_FAILED` event will show up in the combat log detailing the reason why.
 
 If the server decides that you can use the skill it will **immediately** perform the steps involved in a melee special attack such as the attack table roll, weapon damage calculation, armor reduction, etc. This shows up in the combat log as the `SPELL_CAST_SUCCESS` message. If your Hamstring failed the attack table roll (parry, dodge, miss, immune, etc.) a `SPELL_MISSED` message will immediately follow.
 
