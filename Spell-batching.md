@@ -43,9 +43,9 @@ When you're auto attacking a target the combat log will show you a `SWING_DAMAGE
 If you look at the time difference between the different `SWING_DAMAGE` and `SWING_MISSED` messages you will see they align with a 3.6 weapon swing timer.
 
 ### Instant melee attacks
-Lets use a Hamstring as an example. When you hit the action bar button the client sends the server a message saying it wants to use Hamstring, the server then checks the requirements for using the skill (having enough rage, having a weapon equipped, etc.) If the requirement check is not passed a `SPELL_CAST_FAILED` event will show up in the combat log detailing the reason why.
+Lets use a Hamstring as an example. When you use Hamstring the server checks the requirements for using the skill (having enough rage, having a weapon equipped, etc.), and if the requirement check is not passed a `SPELL_CAST_FAILED` event will show up in the combat log detailing the reason why.
 
-If the server decides that you can use the skill it will **immediately** perform the steps involved in a melee special attack such as the attack table roll, weapon damage calculation, armor reduction, etc., and will send an acknowledgement to the client. This shows up in the combat log as the `SPELL_CAST_SUCCESS` message. If your Hamstring failed the attack table roll (parry, dodge, miss, immune, etc.) a `SPELL_MISSED` message will immediately follow.
+If the server decides that you can use the skill it will **immediately** perform the steps involved in a melee special attack such as the attack table roll, weapon damage calculation, armor reduction, etc. This shows up in the combat log as the `SPELL_CAST_SUCCESS` message. If your Hamstring failed the attack table roll (parry, dodge, miss, immune, etc.) a `SPELL_MISSED` message will immediately follow.
 
 When your Hamstring passes the attack table roll and is about to hit the target spell batching kicks in. Your Hamstring's movement speed debuff and damage are added into the batch processing queue but will not be applied to your target until the next batch is processed by the server (which occurs every 400ms). When this happens the combat log will show you the `SPELL_AURA_APPLLIED` message for the application of the movement speed debuff and the `SPELL_DAMAGE` message for the damage being done to the target. Example:
 
