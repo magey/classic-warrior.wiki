@@ -6,6 +6,7 @@
   * [Spells with a cast time](#spells-with-a-cast-time)
   * [Healing](#healing)
   * [Buffing](#buffing)
+- [Illustration](#illustration)
 
 ## Official statements from Blizzard
 Source: https://web.archive.org/web/20140619092137/us.battle.net/wow/en/forum/topic/13087818929?page=6#114
@@ -129,3 +130,15 @@ When you buff yourself the buff is applied instantly, however when you buff othe
 ```
 
 This log excerpt begins with Skit auto attacking the Scarlet Guardsman. Shortly after, Vannock decides to cast Battle Shout and as can be seen the buff is applied to him immediately. The next batch processing occurs at `15:25:35.515` where we can see several actions taking place: Skit's auto attack swing lands which causes the Scarlet Guardsman to die from the damage, and the Battle Shout cast by Vannock earlier is finally applied to the other party members.
+
+## Illustration
+![batching](https://user-images.githubusercontent.com/44882404/62431053-ac611b80-b72c-11e9-904c-982e750599d2.jpg)
+
+In this awesome infographic made by Beanna we see a Warrior swinging a 2.90 speed weapon and using various abilities. The sequence of events helps illustrate batching interactions as described in the section above:
+
+* The warrior swings his weapon at time 0 (`SWING_DAMAGE`) but the actual damage from his auto attack doesn't land until the next batch window ('SWING_DAMAGE_LANDED`).
+* Later, more than halfway into the batch window, he uses Hamstring (`SPELL_CAST_SUCCESS`) which doesn't apply its slow and damage components until the next batch window.
+* While the GCD triggered by Hamstring is cooling, the Warrior queues an Heroic Strike.
+* When the GCD is done cooling he uses Bloodthirst, which applies its damage component at the next batch window.
+* Finally at time 2.9 his swing timer is finished and he attacks again, but this time he has Heroic Strike queued so it gets cast instead of a regular melee swing (`SPELL_CAST_SUCCESS`). The damage from Heroic Strike is applied at the next batch window.
+
