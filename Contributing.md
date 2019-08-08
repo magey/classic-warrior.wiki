@@ -3,9 +3,8 @@ First, thank you for taking the time & effort to help contribute.
 ## Current tests of interest
 * Battle Shout threat generation on a variable number of party members
 * White melee attacks vs. +3 levels mobs with:
-  * 5 bonus weapon skill and 1% hit from gear/talents
-  * No bonus weapon skill and 1% hit from gear/talents
   * 5 bonus weapon skill and no hit from gear/talents
+  * No bonus weapon skill and no hit from gear/talents
   * Any other non-zero amount of bonus weapon skill and no hit from gear/talents
 * Any other test from issues that are flagged `research needed` / `research in progress`
 
@@ -13,11 +12,9 @@ First, thank you for taking the time & effort to help contribute.
 
 ### Rogue
 * Keep Slice & Dice up as it's a big boost to maximize the number of hits.
-* At level 15 you have access to the Precision talent which can increase hit chance
 
 ### Paladin
 * Preferably make a Human Paladin since that increases the variety of tests that you can perform.
-* At level 15 you have access to the Precision talent which can increase hit chance
 * Use Seal of the Crusader for high attack speed. It's fine if you don't have 100% uptime during the recording - we can compensate for this during log analysis.
 
 ### Warrior
