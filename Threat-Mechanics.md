@@ -1,4 +1,4 @@
-Tanking mechanics are split between **Survivability mechanics** (mob hitting player) and **Threat mechanics** (player hitting mob).  
+Tanking mechanics are split between **Survivability Mechanics** (mob hitting player) and **Threat Mechanics** (player hitting mob).  
 
 This page is specific to **Threat Mechanics**.
 
