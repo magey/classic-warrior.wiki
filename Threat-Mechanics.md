@@ -58,7 +58,7 @@ Threat multipliers are multiplicative
 
 ## Threat Values
 
-Research into threat values was conducted as recently as the final stress test, WoW Classic build 1.13.2.31407 by applying spells to establish aggro and observing how much threat was required to rip aggro. Threat values refer to threat applied in addition to any damage done. Values are normalized to 1.0x multiplier and are rounded down to the nearest whole integer.
+Research into threat values was conducted as recently as the final stress test, WoW Classic build 1.13.2.31407 by applying spells to establish aggro and observing how much damage and/or healing was required to rip aggro. Threat values refer to threat applied in addition to any damage done. Values are normalized to 1.0x multiplier and are rounded down to the nearest whole integer.
 
 Spell|Rank|Threat
 :---:|:---:|:---:
