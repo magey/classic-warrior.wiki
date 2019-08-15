@@ -72,6 +72,20 @@ Shield Bash|1|43
 Demoralizing Shout|1|11
 Revenge|1|83
 
+Note: Several of the above spells generate non-whole-integer values of threat.  Confidence in threat values to the nearest decimal value will require more work in the future.  Values are floored to the nearest whole integer for consistency.
 
-### References
+### Improved Demo Shout
+
+- No difference in threat was observed with Improved Demoralizing Shout.
+
+Spell|Rank|Imp Talents|Trials|Threat Range Observed
+:---:|:---:|:---:|:---:|:---:
+Demoralizing Shout|1|0/5|5|11.19 - 11.54
+Demoralizing Shout|1|1/5|4|11.30 - 11.32
+
+### Battle Shout
+
+WIP
+
+## References
 [Kenco's Guide @ Satrina's](https://web.archive.org/web/20061023002703/http://evilempireguild.org:80/guides/kenco2.php)
