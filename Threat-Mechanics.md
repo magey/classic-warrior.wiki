@@ -57,5 +57,5 @@ Threat multipliers are multiplicative
 - To become the new aggro ("rip") at RANGED range, you must be 30% above the current aggro.
 
 
-###References
+### References
 [Kenco's Guide @ Satrina's](https://web.archive.org/web/20061023002703/http://evilempireguild.org:80/guides/kenco2.php)
