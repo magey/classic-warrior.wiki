@@ -56,6 +56,22 @@ Threat multipliers are multiplicative
 - To become the new aggro ("rip") at MELEE range, you must be 10% above the current aggro.
 - To become the new aggro ("rip") at RANGED range, you must be 30% above the current aggro.
 
+## Threat Values
+
+Research into threat values was conducted as recently as the final stress test, WoW Classic build 1.13.2.31407 by applying spells to establish aggro and observing how much threat was required to rip aggro. Threat values refer to threat applied in addition to any damage done. Values are normalized to 1.0x multiplier and are rounded down to the nearest whole integer.
+
+Spell|Rank|Threat
+:---:|:---:|:---:
+Battle Shout|1|1
+Thunder Clap|1|13
+Heroic Strike|2|31
+Hamstring|1|22
+Sunder Armor|1|47
+Battle Shout|2|12
+Shield Bash|1|43
+Demoralizing Shout|1|11
+Revenge|1|83
+
 
 ### References
 [Kenco's Guide @ Satrina's](https://web.archive.org/web/20061023002703/http://evilempireguild.org:80/guides/kenco2.php)
