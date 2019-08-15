@@ -3,7 +3,7 @@ Tanking mechanics are split between **Survivability Mechanics** (mob hitting pla
 This page is specific to **Survivability Mechanics**.
 
 
-## Definitions
+## Common Definitions
 
 ### Mitigation
 - Your capacity to absorb, avoid, or reduce damage taken.
