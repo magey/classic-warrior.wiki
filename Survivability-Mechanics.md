@@ -1,4 +1,4 @@
-Tanking mechanics are split between **Survivability Mechanics** (mob hitting player) and **Threat Mechanics** (player hitting mob).
+Tanking mechanics are split between [**Survivability Mechanics**](https://github.com/magey/classic-warrior/wiki/Survivability-Mechanics) (mob hitting player) and [**Threat Mechanics**](https://github.com/magey/classic-warrior/wiki/Threat-Mechanics) (player hitting mob).  
 
 This page is specific to **Survivability Mechanics**.
 
