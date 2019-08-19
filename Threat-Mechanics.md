@@ -13,8 +13,8 @@ This page is specific to **Threat Mechanics**.
   * [Stance Multipliers](#stance-multipliers)
   * [Aggro Thresholds](#aggro-thresholds)
   * [Battle Shout Testing](#battle-shout-testing)
-  * [Target at +2 levels (n=1999)](#target-at-2-levels-n1999)
   * [Improved Demo Shout](#improved-demo-shout)
+  * [Improved Shield Block](#improved-shield-block)
 
 
 ## Officially confirmed by Blizzard
@@ -151,6 +151,17 @@ Spell|Rank|Imp Talents|Trials|Threat Range Observed
 :---:|:---:|:---:|:---:|:---:
 Demoralizing Shout|1|0/5|5|11.19 - 11.54
 Demoralizing Shout|1|1/5|4|11.30 - 11.32
+
+### Improved Shield Block
+
+- 5/5 Improved Shield Block Power Gains Threat test
+- Needs more extensive testing + Bloodrage + Rage potion + Unbridled Wrath
+
+Stance|Rage Gain|Dmg Threshold|Dmg Rip|Threat Range Observed
+:---:|:---:|:---:|:---:|:---:
+Battle|1|4|7|3.64 - 6.36
+Battle|1|4|7|3.64 - 6.36
+Defensive|1|5|6|4.55 - 5.45
 
 ## External References
 [Kenco's Guide @ Satrina's](https://web.archive.org/web/20061023002703/http://evilempireguild.org:80/guides/kenco2.php)
