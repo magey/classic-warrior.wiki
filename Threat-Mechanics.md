@@ -117,16 +117,16 @@ Defensive|10|14|15|12.73 - 13.64|1.27x - 1.36x
 
 ### Aggro Thresholds
 * Uses healing = 0.5x Threat per point healed.
-* Threat Range corrected for 1.3x Defensive Stance Threat Multiplier.
+* Tests done in Defensive Stance and have been corrected for Stance Threat Multiplier
 
-Stance|Warr Dmg|Healing Threshold|Healing Rip|Healer Position|Threat Range|Threshold
-:---:|:---:|:---:|:---:|:---:|:---:|:---:
-Defensive|102|256|307|Melee|98.5 - 118.1|0.97x - 1.16x
-Defensive|71|156|207|Melee|60.0 - 79.6|0.85x - 1.12x
-Defensive|108|269|324|Melee|103.5 - 124.6|0.96x - 1.15x
-Defensive|97|311|365|Ranged|119.6 - 140.4|1.23x - 1.45x
-Defensive|116|391|442|Ranged|150.4 - 170.0|1.30x - 1.45x
-Defensive|116|338|393|Ranged|130.0 - 151.2|1.12x - 1.30x
+Warr Dmg|Healing Threshold|Healing Rip|Healer Position|Threat Range|Threshold
+:---:|:---:|:---:|:---:|:---:|:---:
+102|256|307|Melee|98.5 - 118.1|0.97x - 1.16x
+71|156|207|Melee|60.0 - 79.6|0.85x - 1.12x
+108|269|324|Melee|103.5 - 124.6|0.96x - 1.15x
+97|311|365|Ranged|119.6 - 140.4|1.23x - 1.45x
+116|391|442|Ranged|150.4 - 170.0|1.30x - 1.45x
+116|338|393|Ranged|130.0 - 151.2|1.12x - 1.30x
 
 ### Battle Shout Testing
 * Rank 2 Battle Shout (Threat = ~12)
