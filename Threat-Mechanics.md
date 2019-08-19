@@ -119,7 +119,7 @@ Defensive|10|14|15|12.73 - 13.64|1.27x - 1.36x
 * Uses healing = 0.5x Threat per point healed.
 * Tests done in Defensive Stance and have been corrected for Stance Threat Multiplier
 
-Warr Dmg|Healing Threshold|Healing Rip|Healer Position|Threat Range|Threshold
+Warr Dmg|Healing Threshold|Healing Rip|Range|Threat Range|Threshold
 :---:|:---:|:---:|:---:|:---:|:---:
 102|256|307|Melee|98.5 - 118.1|0.97x - 1.16x
 71|156|207|Melee|60.0 - 79.6|0.85x - 1.12x
