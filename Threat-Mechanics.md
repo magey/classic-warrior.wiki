@@ -90,6 +90,8 @@ Demoralizing Shout|1|1/5|4|11.30 - 11.32
 
 ### Battle Shout
 
+- Like other buff mechanics, Battle Shout generates more threat the more targets it buffs.
+- Buff targets must be in combat with the mobs you wish to generate threat against.
 - Battle Shout threat is not capped at 5 party members and pets.
 - Guardians do not receive shout buffs (Gnomish Battle Chicken, Mechanical Yeti, etc.)
 
