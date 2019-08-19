@@ -13,7 +13,7 @@ The current target of the mob being tanked
 Imaginary points that contribute toward defining Aggro
 - In most situations, the player with the highest threat will have aggro.
 - For the sake of defining threat, a standard of 1 damage = 1 threat is used.
-- Actions can cause non-integer amounts of threat.
+- Actions can generate non-integer amounts of threat.
 ### Threat Table 
 The list of players a mob is tracking threat for.
 - If you are in combat with a mob, you are on its threat table.
@@ -28,21 +28,22 @@ Actions that cause you to be added to a mob's threat table include:
   * Raid boss combat pulse - every 2 seconds, raid bosses in combat put everyone in the instance into combat and onto their threat table.
   * In-combat proximity - some mobs will periodically put players around them into combat and add them to their combat table.  Not all mobs do this.
 
-## Common Actions that cause Threat
+## Common Actions that generate Threat
 ### Doing Damage 
-Every 1 point of damage done causes 1 threat.
+Every 1 point of damage done generates 1 threat.
 - This is the standard around which all other threat values are defined.
 ### Healing 
-Every 1 point of healing causes 0.5 threat. 
+Every 1 point of healing generates 0.5 threat. 
 - Healing threat is split among all mobs that the healing target is in combat with.
 - Healing threat is applied to the healer.
 ### Buffing and Debuffing
-Applying buffs and debuffs causes varying amounts of threat. 
+Applying buffs and debuffs generates varying amounts of threat. 
+- Threat is generated for each buff applied (e.g. Battle Shout)
 - Buff threat is split among all mobs that the buff target is in combat with.
 - Debuff threat is applied only to the mobs being debuffed.
-- Reapplying buffs and debuffs continues to cause threat.
+- Reapplying buffs and debuffs continues to generate threat.
 ### Power gains 
-Most special effects that cause gain of mana, rage, or energy cause threat.
+Most special effects that cause a gain of mana, rage, or energy generate threat.
 - This includes mana potions, rage potions, and thistle tea.  
 - This does not include hp5 or mp5 effects such as troll racial or drinking.
 - Power gains threat is split among all mobs that the gainer is in combat with.  
