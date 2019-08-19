@@ -106,20 +106,20 @@ Note: Several of the above spells generate non-whole-integer values of threat.  
 ### Stance Multipliers
 * Threat Range corrected for 1.1x melee rip threshold
 
-Stance|Warr Dmg|Dmg Threshold|Dmg Rip|Threat Range Observed|Multiplier
+Stance|Warr Dmg|Dmg Threshold|Dmg Rip|Threat Range|Multiplier
 :---:|:---:|:---:|:---:|:---:|:---:
-Battle|42|36|38|32.73 - 34.55|(0.78x - 0.82x]
-Battle|43|37|38|33.64 - 34.55|(0.78x - 0.80x]
-Battle|35|30|32|27.27 - 29.09|(0.78x - 0.83x]
-Defensive|37|52|53|47.27 - 48.18|(1.28x - 1.30x]
-Defensive|32|45|46|40.91 - 41.82|(1.28x - 1.31x]
-Defensive|10|14|15|12.73 - 13.64|(1.27x - 1.36x]
+Battle|42|36|38|32.73-34.55|0.78x-0.82x
+Battle|43|37|38|33.64-34.55|0.78x-0.80x
+Battle|35|30|32|27.27-29.09|0.78x-0.83x
+Defensive|37|52|53|47.27-48.18|1.28x-1.30x
+Defensive|32|45|46|40.91-41.82|1.28x-1.31x
+Defensive|10|14|15|12.73-13.64|1.27x-1.36x
 
 ### Aggro Thresholds
 * Uses healing = 0.5x Threat per point healed.
-* Threat Range corrected for 1.3x Threat Multiplier.
+* Threat Range corrected for 1.3x Defensive Stance Threat Multiplier.
 
-Stance|Warr Dmg|Healing Threshold|Healing Rip|Healer Position|Threat Range Observed|Threshold
+Stance|Warr Dmg|Healing Threshold|Healing Rip|Healer Position|Threat Range|Threshold
 :---:|:---:|:---:|:---:|:---:|:---:|:---:
 Defensive|102|256|307|Melee|98.5 - 118.1|0.97x - 1.16x
 Defensive|71|156|207|Melee|60.0 - 79.6|0.85x - 1.12x
