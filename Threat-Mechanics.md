@@ -117,7 +117,7 @@ Defensive|10|14|15|12.73 - 13.64|1.27x - 1.36x
 
 ### Aggro Thresholds
 * Uses healing = 0.5x Threat per point healed.
-* Tests done in Defensive Stance and have been corrected for Stance Threat Multiplier
+* Tests were conducted in Defensive Stance and have been corrected for Stance Threat Multiplier
 
 Warr Dmg|Healing Threshold|Healing Rip|Range|Threat Range|Threshold
 :---:|:---:|:---:|:---:|:---:|:---:
