@@ -86,11 +86,11 @@ Battle Shout|1|1
 Thunder Clap|1|13
 Heroic Strike|2|31
 Hamstring|1|22
-Sunder Armor|1|47
+Sunder Armor|1|46
 Battle Shout|2|12
 Shield Bash|1|43
 Demoralizing Shout|1|11
-Revenge|1|83
+Revenge|1|82
 
 Note: Several of the above spells generate non-whole-integer values of threat.  Confidence in threat values to the nearest decimal value will require more work in the future.  Values are floored to the nearest whole integer for consistency.
 
