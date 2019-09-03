@@ -60,9 +60,10 @@ Applying buffs and debuffs generates varying amounts of threat.
 ### Power gains 
 Most special effects that cause a gain of mana, rage, or energy generate threat.
 - This includes mana potions, rage potions, and thistle tea.  
-- This does not include hp5 or mp5 effects such as troll racial or drinking.
+- This does not include hp5 or mp5 effects such as troll racial eating.
 - Power gains threat is split among all mobs that the gainer is in combat with.  
 - Power gains are not affected the same way by threat multipliers (stances, e.g.) as other abilities.
+- Drinking does cause some threat.
 
 ## Threat Multipliers
 - Battle Stance threat multiplier is 0.8x
