@@ -1,5 +1,3 @@
-# Windfury Totem
-
 Windfury Totem (WF) is a temporary weapon enchant on your **main-hand** weapon that give a **20%** chance on hit to proc 1 extra attack with bonus attack power. In the context of vanilla/classic WoW an extra attack is not really an additional attack, but instead when you gain an extra attack the game finishes your swing timer immediately so you swing right away and the swing timer resets. This behavior extends to on-next-swing attacks since they follow your swing timer; when you have e.g. Heroic Strike queued and you use an instant attack like Bloodthirst which procs WF the Heroic Strike happens immediately assuming you had enough rage for it when the proc occurred.
 
 ## Proc triggers
