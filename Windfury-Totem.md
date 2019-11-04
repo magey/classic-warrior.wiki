@@ -79,4 +79,4 @@ At time `17:32:57.469` Bloodthirst was cast (SPELL_CAST_SUCCESS) and proc'd WF. 
 In this particular example the uptime of the buff was 1501ms; no additional swings occurred after the WF extra hit which means there was still 1 charge left in the aura so it stayed up until it expired 1.5s later.
 
 Refer to this handy infographic made by Beanna that demonstrates this scenario (right-click and open in new tab to see in full resolution):
-![](https://cdn.discordapp.com/attachments/575122757986156557/613110859929223168/batching_WF2.jpg)
+![](https://cdn.discordapp.com/attachments/593550771958710409/641046173511188500/batching_WF2_cropped.png)
