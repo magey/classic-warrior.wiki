@@ -49,6 +49,9 @@ At time `19:35:05.271` a normal melee swing (SWING_DAMAGE) occurred which proc'd
 
 In this particular example the uptime of the buff was 617ms; 216ms until the batch tick following the original swing, and then 401ms more until the tick that removes the charges.
 
+Refer to this handy infographic made by Beanna that demonstrates this scenario (right-click and open in new tab to see in full resolution):
+![](https://cdn.discordapp.com/attachments/575122757986156557/613110847891439799/batching_WF1.jpg)
+
 ### Triggered by melee spell
 
 When the proc is triggered by a melee spell (instant attack, on-next-swing attack or Slam) one charge is consumed right away by the extra swing and the buff has an uptime between **400ms** to **1500ms** depending on a few conditions:
@@ -74,3 +77,6 @@ Combat log example:
 At time `17:32:57.469` Bloodthirst was cast (SPELL_CAST_SUCCESS) and proc'd WF. We observe that the cast, aura application and extra swing all happen at the same time. The damage application of the Bloodthirst cast and the extra swing happened in the next batch processing tick at `17:32:57.850`. A charge is removed from the WF aura ~410ms later in the next batch processing tick at `17:32:58.260`, then the AP buff stays up until it at expires at `17:32:58.970`.
 
 In this particular example the uptime of the buff was 1501ms; no additional swings occurred after the WF extra hit which means there was still 1 charge left in the aura so it stayed up until it expired 1.5s later.
+
+Refer to this handy infographic made by Beanna that demonstrates this scenario (right-click and open in new tab to see in full resolution):
+![](https://cdn.discordapp.com/attachments/575122757986156557/613110859929223168/batching_WF2.jpg)
