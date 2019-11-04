@@ -28,7 +28,7 @@ Some things to note:
 
 ### Triggered by a normal melee swing
 
-When the proc is triggered by a normal melee swing the two charges are consumed right away (one normal swing + one extra swing) and the buff has an uptime between **400ms** to **800ms** depending on when the next batch processing tick occurred relative to the original swing that proc'd WF.
+When the proc is triggered by a normal melee swing the two charges are consumed right away (one normal swing + one extra swing) and the buff has an uptime between **400ms** to **800ms** depending on when the next batch processing tick occurred relative to the original swing that proc'd WF. Note that while the normal swing that proc'd WF consumes a charge it does **not** benefit from the bonus AP.
 
 As an extreme example, if the melee swing happened 1ms after a batch tick then the next tick which applies the damage of the melee swings would happen 399ms later, and the tick which finally removes the buff will happen 400ms after that, giving the buff an uptime of 799ms.
 
