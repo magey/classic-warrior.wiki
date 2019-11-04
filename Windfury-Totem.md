@@ -54,7 +54,7 @@ Refer to this handy infographic made by Beanna that demonstrates this scenario (
 
 ### Triggered by melee spell
 
-When the proc is triggered by a melee spell (instant attack, on-next-swing attack or Slam) one charge is consumed right away by the extra swing and the buff has an uptime between **400ms** to **1500ms** depending on a few conditions:
+When the proc is triggered by a melee spell (instant attack, on-next-swing attack or Slam) one charge is consumed right away by the extra swing. Note that if the trigger is an on-next-swing attack then this attack **does not** consume a charge since it's not an actual melee swing - it was replaced by a spell cast. The buff has an uptime between **400ms** to **1500ms** depending on a few conditions:
 
 * If no other melee swing occurs after the WF extra swing then the uptime of the buff will be **1500ms**.
 * If an additional melee swing occurs during the time the buff is up it will consume a charge, will benefit from the bonus AP and will affect the uptime of the buff. An additional swing can either be an off-hand swing, a main-hand swing as a result of haste effects reducing the swing timer below 1.5s or another extra attack proc'd by the WF extra hit.
