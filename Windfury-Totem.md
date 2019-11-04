@@ -58,6 +58,7 @@ When the proc is triggered by a melee spell (instant attack, on-next-swing attac
 	* If the additional swing occurs before the batch tick that applies the damage of the WF extra swing (SWING_DAMAGE_LANDED) then the uptime of the buff will be similar to being triggered from a normal melee swing (see description above).
 	* If the additional swing occurs after the batch tick that applies the damage of the WF extra swing (SWING_DAMAGE_LANDED) but before the batch tick that removes the charge consumed by the WF extra swing (SPELL_AURA_REMOVED_DOSE) the then the uptime of the buff will be between **800ms** to **1200ms**.
 	* If the additional swing occurs after the batch tick that removes the charge consumed by the WF extra swing (SPELL_AURA_REMOVED_DOSE) the then the uptime of the buff will be **1500ms**.
+* If a melee swing occurred (SWING_DAMAGE) before WF was triggered but the batch that applies its damage hasn't happened yet (SWING_DAMAGE_LANDED), its damage will be applied in the same batch that applies the WF extra hit damage and it will consume a charge but **not** benefit from the extra AP (remember that damage is calculated immediately and this swing happened before the WF AP buff was applied on you). In this case the uptime of the buff will be similar to being triggered from a normal melee swing (see description above).
 
 Combat log example:
 ```
