@@ -80,3 +80,10 @@ In this particular example the uptime of the buff was 1501ms; no additional swin
 
 Refer to this handy infographic made by Beanna that demonstrates this scenario (right-click and open in new tab to see in full resolution):
 ![](https://cdn.discordapp.com/attachments/593550771958710409/641046173511188500/batching_WF2_cropped.png)
+
+### Triggered by melee spell while an on-next-swing attack is queued
+
+The details of this scenario are very similar to the one described above for general melee spells but instead of gaining an extra melee swing the queued attack (Heroic Strike or Cleave) is executed immediately if you have enough rage for it, and it does not consume a charge from the AP buff since it converts the melee swing into a spell cast.
+
+Refer to this handy infographic made by Beanna that demonstrates this scenario (right-click and open in new tab to see in full resolution):
+![](https://cdn.discordapp.com/attachments/593550771958710409/641977627288141835/batching_WF3_cropped.png)
