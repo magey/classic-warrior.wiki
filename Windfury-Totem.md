@@ -24,7 +24,7 @@ Some things to note:
 * A melee swing consumes a charge when it actually deals damage, i.e. when the SWING_DAMAGE_LANDED event occurs at the next batch processing tick and not when the swing timer runs (SWING_DAMAGE).
 * When a charge is consumed it is removed in the batch processing tick following the event that consumed it, meaning that when a melee swing consumes a charge it happens in two batch ticks; the first one applies the damage of the swing and registers the swing as having dealt damage; the next tick actually deducts the charge from the aura.
 
-## Buff uptime
+## Buff mechanics
 
 ### Triggered by a normal melee swing
 
