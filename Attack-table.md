@@ -55,6 +55,13 @@ If the target is a player:
 
 Which means with +5 weapon skill bonus you only have 6% chance to miss mobs 3 levels higher than you, instead of 8% with no weapon skill bonus.
 
+Beaza also tells us that the dual-wield miss chance is 80% of the miss chance calculated above plus 20%, which makes the dual-wield miss formula:
+
+```
+DualWieldMissChance = NormalMissChance * 0.8 + 20%
+```
+**<sup>\* Note: this formula currently comes without warranty until we have a significant enough data set for dual-wield tests to confirm it**
+
 ### Glancing blows
 Out test results agree with Beaza's [formula on glancing blow chance from wowwiki](https://wowwiki.fandom.com/wiki/Weapon_skill?diff=prev&oldid=349241) which can be summarized as follows for melee classes:
 
