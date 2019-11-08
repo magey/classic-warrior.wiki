@@ -135,6 +135,15 @@ While Blizzard hasn't said anything about block chance specifically, we assumed 
 
 Beaza's assertion that mobs cannot block more than 5% of attacks regardless of rating difference fits with our test results. While not an official confirmation, Beaza formulas have proven to be correct in other areas so this might be a hint that this behavior should be expected.
 
+Summing up:
+```
+If the target is a mob:
+    BlockChance = MIN(5%, 5% + (TargetLevel*5 - AttackerSkill) * 0.1%)
+
+If the target is a player:
+    BlockChance = PlayerBlock + (PlayerDefense - AttackerSkill) * 0.04%
+```
+
 ### Critical Strike
 
 Our test results match Blizzard's official statement; your critical strike chance is reduced by 1% for each level the target has above you. The change to your critical strike chance also seems to follow Beaza's [edits to wowwiki](https://wowwiki.fandom.com/wiki/Critical_strike?diff=prev&oldid=349108) which say:
