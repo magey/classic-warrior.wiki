@@ -37,8 +37,8 @@ The list of players a mob is tracking threat for.
 
 Actions that cause you to be added to a mob's threat table include:
   * Body Pulling - e.g. getting too close to an aggressive mob or linked mobs that is/are out of combat.
-  * Dealing Damage to a mob
-  * Debuffing a mob - with exceptions: Hunter's Mark, Mind Vision, and Mind Soothe will not place you on threat tables.
+  * Dealing Damage to a mob.
+  * Debuffing a mob, with exceptions: Hunter's Mark, Mind Vision, and Mind Soothe will not place you on threat tables.
   * Healing a friendly target already on a mob's threat table.
   * Buffing a friendly target already on a mob's threat table.
   * Raid boss combat pulse - every 2 seconds, raid bosses in combat put everyone in the instance into combat and onto their threat table.
