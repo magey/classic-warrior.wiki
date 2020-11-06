@@ -290,3 +290,8 @@ dmzor (30)|Paladin|8.96%<sup>*</sup>|Plains Creeper (33)|1200|[link](https://git
 * Block: **5.13% ±0.26%** (1441)
 * Glancing: **40.28% ±0.57%** (11305)
 * Glance Reduction: **~14.82%**
+
+### Target at +3 levels, +9 weapon skill
+| Player (level) | Class | Spellbook Crit | Target (level) | Attacks | Log |
+|:--------------------:|:-------:|:------------------:|:----------------------------------------------:|:-------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| tilkku (57) | Rogue | 6.02% | Gordok Spirit  (60) | 21911 | [link](https://www.warcraftlogs.com/reports/YyNrbCdpn8qkjP9L) |
