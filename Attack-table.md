@@ -6,7 +6,6 @@ Everything we know so far about attack tables in WoW Classic.
   * [Glancing blows](#glancing-blows)
   * [Weapon Skill](#weapon-skill)
   * [Dodge](#dodge)
-  * [Parry](#parry)
   * [Block](#block)
   * [Critical Strike](#critical-strike)
 - [Test breakdown](#test-breakdown)
@@ -128,23 +127,6 @@ If the target is a player:
 ```
 
 This means that with +5 weapon skill vs. a +3 level mob your chance to be dodged will decrease from 6.5% to 6%. Our data for +5 skill vs. 3+ mob found below shows that dodge chance is converging around 6% as expected.
-
-### Parry
-
-Beaza does not inform us about the detailed formula for parry on the wowwiki unfortunately. The assumption is that, like dodge, parry chances are affected by the weapon skill difference between the attacker and the target.
-
-Howevever, Blizzard states:
-
->Creatures that are 3 levels above the player have a 14% Parry chance
-
-Our data set performed on the live client shows that weapon skill does not reduce the parry chance against a creature +3 levels above the player.
-
-Our data for creatures +0, +1 and +2 levels above the player seem to indicate a +0.75% parry chance increase per level difference but the data sample is too low to confirm this hypothesis.
-
-```
-If the target is a mob +3 levels above the player:
-    ParryChance = 14%
-```
 
 ### Block
 While Blizzard hasn't said anything about block chance specifically, we assumed it would function like dodge meaning vs. a +3 level mob you would have 6.5% chance to be blocked. We were confounded when the results of our tests showed ~5% block chance even for +3 level mobs. Recently found [edits by Beaza](https://wowwiki.fandom.com/wiki/Block?diff=prev&oldid=349026) to the Block entry on wowwiki state the following:
