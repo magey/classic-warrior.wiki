@@ -16,6 +16,8 @@ Everything we know so far about attack tables in WoW Classic.
   * [Target at +3 levels, +2 weapon skill (n=1200)](#target-at-3-levels-2-weapon-skill-n1200)
   * [Target at +3 levels, +5 weapon skill (n=28063)](#target-at-3-levels-5-weapon-skill-n28063)
 - [Test breakdown (dual-wield)](#test-breakdown-dual-wield)
+  * [Target at +3 levels, +0 weapon skill, +27% hit](#target-at-3-levels-0-weapon-skill-27-hit)
+  * [Target at +3 levels, +0 weapon skill, +28% hit](#target-at-3-levels-0-weapon-skill-28-hit)
 
 ## Officially confirmed by Blizzard
 Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
