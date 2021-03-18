@@ -8,13 +8,14 @@ Everything we know so far about attack tables in WoW Classic.
   * [Dodge](#dodge)
   * [Block](#block)
   * [Critical Strike](#critical-strike)
-- [Test breakdown](#test-breakdown)
+- [Test breakdown (single weapon)](#test-breakdown-single-weapon)
   * [Equal level target (n=7044)](#equal-level-target-n7044)
   * [Target at +1 level (n=2000)](#target-at-1-level-n2000)
   * [Target at +2 levels (n=1999)](#target-at-2-levels-n1999)
   * [Target at +3 levels (n=31779)](#target-at-3-levels-n31779)
   * [Target at +3 levels, +2 weapon skill (n=1200)](#target-at-3-levels-2-weapon-skill-n1200)
   * [Target at +3 levels, +5 weapon skill (n=28063)](#target-at-3-levels-5-weapon-skill-n28063)
+- [Test breakdown (dual-wield)](#test-breakdown-dual-wield)
 
 ## Officially confirmed by Blizzard
 Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
@@ -55,12 +56,15 @@ If the target is a player:
 
 Which means with +5 weapon skill bonus you only have 6% chance to miss mobs 3 levels higher than you, instead of 8% with no weapon skill bonus.
 
-Beaza also tells us that the dual-wield miss chance is 80% of the miss chance calculated above plus 20%, which makes the dual-wield miss formula:
+Beaza also tells us that the dual-wield miss chance is 80% of the miss chance calculated above plus 20%. The [next revision of that wowwiki entry](https://wowwiki-archive.fandom.com/wiki/Miss?oldid=356356) by Beaza created **December 6th 2006**, a day after the TBC prepatch hit live servers, states: 
+
+> Dual-wielding **_used to be a special case_**. The chance to miss on each weapon was 80% times the chance calculated above, plus 20%. If a miss chance calculated as above came out to 5% then dual-wielding increased this miss chance to 24% (which was 80% * 5% + 20%) for each weapon. A 10% miss chance with one weapon would have become a 28% chance for each dual-wielded weapon, and so on. WoW was patched to change this formula to a flat rate of +19% miss chance when dual-wielding. For the common base miss chance of 5% the result is still 24% but now instead of 28% on a base miss chance of 10% the miss rate goes to 29% for a 10% base (which is of course 10% + 19%).
+
+This made us believe that the flat 19% dual-wield miss penalty was a TBC change. That is, until now. [Recent data collected by Bimmy on the PTR](#test-breakdown-dual-wield) during February 2021 clearly shows us the dual-wield miss penalty in Classic is indeed a flat 19%. In his test with 300 weapon skill and +27% hit vs a +3 level mob he had an effective 26% chance to hit (after factoring in hit suppression) and he should have missed 0.4% of his attacks according to the old Beaza formula: `8% base * 0.8 + 20% = 26.4% miss chance`. Instead, he missed a flat round 1% of his attacks which fits the flat 19% formula `8% base + 19% = 27%`. In conclusion:
 
 ```
-DualWieldMissChance = NormalMissChance * 0.8 + 20%
+DualWieldMissChance = NormalMissChance + 19%
 ```
-**<sup>\* Note: this formula currently comes without warranty until we have a significant enough data set for dual-wield tests to confirm it**
 
 ### Glancing blows
 Out test results agree with Beaza's [formula on glancing blow chance from wowwiki](https://wowwiki.fandom.com/wiki/Weapon_skill?diff=prev&oldid=349241) which can be summarized as follows for melee classes:
@@ -173,7 +177,7 @@ In addition, when fighting +3 level mobs there's a flat modifier placed on your 
 
 While Blizzard only revealed the nature of this modifier but not its value, we've done [extensive research with upwards of 60K hits](https://github.com/magey/classic-warrior/wiki/Crit-aura-suppression) and concluded that the modifier is most likely a flat **1.8%** reduction to your crit chance gained from auras. If you don't have any crit from auras you are not affected by this, but still affected by the 3% suppression due to skill/defense difference mentioned above. Realistically, you will most likely have at least 2% crit from auras through one of the sources mentioned above even while leveling past level 10 (think 2/5 Cruelty) and certainly at level 60, putting your total suppression against +3 level mobs at **4.8%**.
 
-## Test breakdown
+## Test breakdown (single weapon)
 **Note:** all hits are white only
 ### Equal level target (n=7044)
 
@@ -304,3 +308,36 @@ dmzor (30)|Paladin|8.96%<sup>*</sup>|Plains Creeper (33)|1200|[link](https://git
 * Dodge: **5.70% (5.30% - 6.13%)** (1250)
 * Block: **5.13% (4.76% - 5.54%)** (1126)
 * Glancing: **40.36% (39.50% - 41.23%)** (8844)
+
+## Test breakdown (dual-wield)
+**Note:** all hits are white only
+
+### Target at +3 levels, +0 weapon skill, +27% hit
+| Player (level) | Class | Spellbook Crit | Target (level) | Attacks | Log |
+|:--------------------:|:-------:|:------------------:|:----------------------------------------------:|:-------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Zorzor (60) | Rogue | 26.90% | Boss Dummy (63) | 48445 | [link](https://github.com/magey/classic-warrior/files/6166640/Dual.300.skill.27.hit.vs.315.skill.Zorzor.zip) |
+
+* Hit: **30.60% ±0.41%** (14824)
+* Crit: **21.81% ±0.37%** (10564)
+* Crit Difference: **~5.10%**
+* Miss: **1.01% ±0.09%** (489)
+* Parry: **0.00% ±0.00%** (0)
+* Dodge: **6.43% ±0.22%** (3115)
+* Block: **0.00% ±0.00%** (0)
+* Glancing: **40.15% ±0.44%** (19453)
+* Glance Reduction: **~35.02%**
+
+### Target at +3 levels, +0 weapon skill, +28% hit
+| Player (level) | Class | Spellbook Crit | Target (level) | Attacks | Log |
+|:--------------------:|:-------:|:------------------:|:----------------------------------------------:|:-------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Zorzor (60) | Rogue | 26.90% | Boss Dummy (63) | 5398 | [link](https://github.com/magey/classic-warrior/files/6166667/Dual.300.skill.28.hit.vs.315.skill.Zorzor.txt) |
+
+* Hit: **31.70% ±1.24%** (1711)
+* Crit: **22.05% ±1.11%** (1190)
+* Crit Difference: **~4.86%**
+* Miss: **0.00% ±0.00%** (0)
+* Parry: **0.00% ±0.00%** (0)
+* Dodge: **6.58% ±0.66%** (355)
+* Block: **0.00% ±0.00%** (0)
+* Glancing: **39.68% ±1.31%** (2142)
+* Glance Reduction: **~35.23%**
