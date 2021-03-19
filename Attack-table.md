@@ -58,7 +58,7 @@ If the target is a player:
 
 Which means with +5 weapon skill bonus you only have 6% chance to miss mobs 3 levels higher than you, instead of 8% with no weapon skill bonus.
 
-Beaza also tells us that the dual-wield miss chance is 80% of the miss chance calculated above plus 20%. The [next revision of that wowwiki entry](https://wowwiki-archive.fandom.com/wiki/Miss?oldid=356356) by Beaza created **December 6th 2006**, a day after the TBC prepatch hit live servers, states: 
+Beaza also tells us that the dual-wield miss chance is 80% of the miss chance calculated above plus 20%. The [next revision of that wowwiki entry](https://wowwiki-archive.fandom.com/wiki/Miss?diff=prev&oldid=356356) by Beaza created **December 6th 2006**, a day after the TBC prepatch hit live servers, states: 
 
 > Dual-wielding **_used to be a special case_**. The chance to miss on each weapon was 80% times the chance calculated above, plus 20%. If a miss chance calculated as above came out to 5% then dual-wielding increased this miss chance to 24% (which was 80% * 5% + 20%) for each weapon. A 10% miss chance with one weapon would have become a 28% chance for each dual-wielded weapon, and so on. WoW was patched to change this formula to a flat rate of +19% miss chance when dual-wielding. For the common base miss chance of 5% the result is still 24% but now instead of 28% on a base miss chance of 10% the miss rate goes to 29% for a 10% base (which is of course 10% + 19%).
 
