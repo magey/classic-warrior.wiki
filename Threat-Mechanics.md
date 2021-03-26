@@ -78,22 +78,30 @@ Threat multipliers are multiplicative
 - To become the new aggro ("rip") at RANGED range, you must be 30% above the current aggro.
 
 ## Threat Values
+Spell threat values were confirmed [here](https://docs.google.com/spreadsheets/d/1VLmhdNX_hZcud8Q0n2I1fPv7y8g8BHYhH_cmIkmd_-s/edit#gid=1992655717). Initial work by Resultsmayvary [here](https://docs.google.com/spreadsheets/d/1z_I0oU5IOmQA5RQX26xOvj3ycLRMTVoZapFLY7OG-8c/edit#gid=1414903181). Values were tested on live patch version 1.13.6.37497 with threat API macro `/run local _,_,_,_,t=UnitDetailedThreatSituation("player","target") if t then DEFAULT_CHAT_FRAME:AddMessage(t) else DEFAULT_CHAT_FRAME:AddMessage("No threat") end` to dump between abilities. Note several abilities have threat multipliers ('Multiplier' below) on the damage they do in addition to additive (sometimes called 'Innate Threat' in other sources, 'Threat' below) bonus threat when the ability at least partially connects. Partially connects means that a mob that is immune to an effect (such as a slow or stun) would still be subject to bonus threat from an ability so long as that ability does some damage to the mob. An ability that does no damage (such as a fully blocked Revenge) deals no bonus threat.
 
-Research into individual threat values was conducted as recently as the final stress test, WoW Classic build 1.13.2.31407 by applying spells to establish aggro and observing how much damage and/or healing was required to rip aggro. Threat values refer to threat applied in addition to any damage done. Values are normalized to 1.0x multiplier and are rounded down to the nearest whole integer.
+Spell|Rank|Threat|Multiplier
+:---:|:---:|:---:|:---:
+Battle Shout|7|60|
+Demoralizing Shout|6|43|
+Heroic Strike|9|173|
+Revenge|6|270|2.25
+Sunder Armor|5|261|
+Disarm|1|99|
+Hamstring|3|135|1.25
+Overpower|4|0|0.75
+Battle Shout|6|52|
+Heroic Strike|8|145|
 
-Spell|Rank|Threat
-:---:|:---:|:---:
-Battle Shout|1|1
-Thunder Clap|1|13
-Heroic Strike|2|31
-Hamstring|1|22
-Sunder Armor|1|46
-Battle Shout|2|12
-Shield Bash|1|43
-Demoralizing Shout|1|11
-Revenge|1|82
+### Thunderfury
 
-Note: Several of the above spells generate non-whole-integer values of threat.  Confidence in threat values to the nearest decimal value will require more work in the future.  Values are floored to the nearest whole integer for consistency.
+The proc from Thunderfury, Blessed Blade of the Windseeker was similarly [tested](https://docs.google.com/spreadsheets/d/1VLmhdNX_hZcud8Q0n2I1fPv7y8g8BHYhH_cmIkmd_-s/edit#gid=1992655717) @ level 60 on live patch version 1.13.6.37497 as above. Thunderfury's proc is divided into three components: (1) a damage component, (2) a single-target attack speed slow debuff, and (3) an aoe nature resistance reduction debuff. Components (2) and (3) are debuffs and do bonus threat on application. The amounts of threat of the three components are as follows:
+
+* 300 single-target nature damage (270 in Defensive Stance) has no threat multiplier (1.0x)
+* Single-target attack speed slow causes **126** additional threat to the main target
+* Aoe nature resistance reduction debuff causes **126** additional threat to each target in range
+
+All three components are affected by stance and other multipliers and total (300+126+126=) **552** threat before modifiers.
 
 ### Battle Shout
 
@@ -102,7 +110,7 @@ Note: Several of the above spells generate non-whole-integer values of threat.  
 - Battle Shout threat is not capped at 5 party members and pets.
 - Guardians do not receive shout buffs (Gnomish Battle Chicken, Mechanical Yeti, etc.)
 
-## Tests
+## Tests (Initial research into individual threat values was conducted during the final stress test, WoW Classic build 1.13.2.31407)
 
 ### Stance Multipliers
 * Threat Range corrected for 1.1x melee rip threshold
