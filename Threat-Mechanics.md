@@ -64,13 +64,13 @@ Most special effects that cause a gain of mana, rage, or energy generate threat.
 - This does not include hp5 or mp5 effects such as troll racial eating.
 - Power gains threat is split among all mobs that the gainer is in combat with.  
 - Power gains are not affected the same way by threat multipliers (stances, e.g.) as other abilities.
-- Drinking does cause some threat.
+- Drinking does cause some (small) threat.
 
 ## Threat Multipliers
 - Battle Stance threat multiplier is 0.8x
 - Berserker Stance threat multiplier is 0.8x
 - Defensive Stance threat multiplier is 1.3x
-- Defiance Talent 5/5 threat multiplier is 1.15x in Defensive Stance
+- Defiance Talent 5/5 threat multiplier is 1.15x while in Defensive Stance
 
 Threat multipliers are multiplicative
   * Example: Defensive Stance 1.3x and Defiance Talent 5/5 1.15x taken together results in (1.3x)(1.15x)=1.495x threat multiplier
@@ -87,23 +87,24 @@ Spell|Rank|Threat|Multiplier
 Shield Slam|4|254|
 Sunder Armor|5|261|
 Revenge|6|270|2.25
+Revenge|5|243|2.25
 Heroic Strike|9|173|
+Heroic Strike|8|145|
 Cleave|5|100|
 Battle Shout|7|60|
-Demoralizing Shout|6|43|
+Battle Shout|6|52|
+Demoralizing Shout|5|43|
 Disarm||99|
 Shield Bash|3|156|1.5
 Thunderclap|6|0|2.5
 Hamstring|3|135|1.25
 Overpower|4|0|0.75
-Battle Shout|6|52|
-Heroic Strike|8|145|
 
 ### Thunderfury
 
 The proc from Thunderfury, Blessed Blade of the Windseeker was similarly [tested](https://docs.google.com/spreadsheets/d/1VLmhdNX_hZcud8Q0n2I1fPv7y8g8BHYhH_cmIkmd_-s/edit#gid=1992655717) @ level 60 on live patch version 1.13.6.37497 as above. Thunderfury's proc is divided into three components: (1) a damage component, (2) a single-target attack speed slow debuff, and (3) an aoe nature resistance reduction debuff. Components (2) and (3) are debuffs and do bonus threat on application. The amounts of threat of the three components are as follows:
 
-* 300 single-target nature damage (270 in Defensive Stance) has no threat multiplier (1.0x)
+* **300** single-target nature damage (270 in Defensive Stance) has no special threat multiplier (1.0x)
 * Single-target attack speed slow causes **126** additional threat to the main target
 * Aoe nature resistance reduction debuff causes **126** additional threat to each target in range
 
