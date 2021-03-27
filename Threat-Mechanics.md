@@ -8,7 +8,9 @@ This page is specific to **Threat Mechanics**.
 - [Threat Multipliers](#threat-multipliers)
 - [Aggro Thresholds](#aggro-thresholds)
 - [Threat Values](#threat-values)
+  * [Thunderfury](#thunderfury)
   * [Battle Shout](#battle-shout)
+  * [Cleave](#cleave)
 - [Tests](#tests)
   * [Stance Multipliers](#stance-multipliers)
   * [Aggro Thresholds](#aggro-thresholds)
@@ -78,16 +80,20 @@ Threat multipliers are multiplicative
 - To become the new aggro ("rip") at RANGED range, you must be 30% above the current aggro.
 
 ## Threat Values
-Spell threat values were confirmed [here](https://docs.google.com/spreadsheets/d/1VLmhdNX_hZcud8Q0n2I1fPv7y8g8BHYhH_cmIkmd_-s/edit#gid=1992655717). Initial work by Resultsmayvary [here](https://docs.google.com/spreadsheets/d/1z_I0oU5IOmQA5RQX26xOvj3ycLRMTVoZapFLY7OG-8c/edit#gid=1414903181). Values were tested on live patch version 1.13.6.37497 with threat API macro `/run local _,_,_,_,t=UnitDetailedThreatSituation("player","target") if t then DEFAULT_CHAT_FRAME:AddMessage(t) else DEFAULT_CHAT_FRAME:AddMessage("No threat") end` to dump between abilities. Note several abilities have threat multipliers ('Multiplier' below) on the damage they do in addition to additive (sometimes called 'Innate Threat' in other sources, 'Threat' below) bonus threat when the ability at least partially connects. Partially connects means that a mob that is immune to an effect (such as a slow or stun) would still be subject to bonus threat from an ability so long as that ability does some damage to the mob. An ability that does no damage (such as a fully blocked Revenge) deals no bonus threat.
+Spell threat values testing available [here](https://docs.google.com/spreadsheets/d/1VLmhdNX_hZcud8Q0n2I1fPv7y8g8BHYhH_cmIkmd_-s/edit#gid=1992655717). Initial work by Resultsmayvary [here](https://docs.google.com/spreadsheets/d/1z_I0oU5IOmQA5RQX26xOvj3ycLRMTVoZapFLY7OG-8c/edit#gid=1414903181). Values were tested on live patch version 1.13.6.37497 with threat API macro `/run local _,_,_,_,t=UnitDetailedThreatSituation("player","target") if t then DEFAULT_CHAT_FRAME:AddMessage(t) else DEFAULT_CHAT_FRAME:AddMessage("No threat") end` to dump between abilities. Note several abilities have threat multipliers ('Multiplier' below) on the damage they do in addition to additive (sometimes called 'Innate Threat' in other sources, 'Threat' below) bonus threat when the ability at least partially connects. Partially connects means that a mob that is immune to an effect (such as a slow or stun) would still be subject to bonus threat from an ability so long as that ability does some damage to the mob. An ability that does no damage (such as a fully blocked Revenge) deals no bonus threat.
 
 Spell|Rank|Threat|Multiplier
 :---:|:---:|:---:|:---:
+Shield Slam|4|254|
+Sunder Armor|5|261|
+Revenge|6|270|2.25
+Heroic Strike|9|173|
+Cleave|5|100|
 Battle Shout|7|60|
 Demoralizing Shout|6|43|
-Heroic Strike|9|173|
-Revenge|6|270|2.25
-Sunder Armor|5|261|
-Disarm|1|99|
+Disarm||99|
+Shield Bash|3|156|1.5
+Thunderclap|6|0|2.5
 Hamstring|3|135|1.25
 Overpower|4|0|0.75
 Battle Shout|6|52|
@@ -110,7 +116,13 @@ All three components are affected by stance and other multipliers and total (300
 - Battle Shout threat is not capped at 5 party members and pets.
 - Guardians do not receive shout buffs (Gnomish Battle Chicken, Mechanical Yeti, etc.)
 
-## Tests (Initial research into individual threat values was conducted during the final stress test, WoW Classic build 1.13.2.31407)
+### Cleave
+
+- Cleave at R5 (lvl 60) does 100 bonus threat (and 50 bonus damage) to each target it hits. It does not split its threat.
+
+## Tests 
+
+Initial research into individual threat values was conducted during the final stress test, WoW Classic build 1.13.2.31407, including stance multipliers, aggro thresholds, and power gains testing, below.  Followup testing on individual values was conducted on live WoW Classic build 1.13.6.37497, including Thunderfury testing, [here](https://docs.google.com/spreadsheets/d/1VLmhdNX_hZcud8Q0n2I1fPv7y8g8BHYhH_cmIkmd_-s/edit#gid=1992655717).
 
 ### Stance Multipliers
 * Threat Range corrected for 1.1x melee rip threshold
