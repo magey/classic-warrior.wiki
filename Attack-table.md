@@ -43,11 +43,13 @@ Blizzard states:
 Our data shows that Miss chance seems to follow Beaza's formula found in his [edits to Miss on wowwiki](https://wowwiki.fandom.com/wiki/Miss?oldid=347982), which also agrees with Blizzard's statement above. Summarized:
 
 ```
-If the target is a mob and defense minus attack rating is 11 or more:
+If the target is a mob and defense minus weapon skill is 11 or more:
     MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.2%
+    HitSuppression = (TargetLevel*5 - AttackerSkill - 10) * 0.2%
 
-If the target is a mob and defense minus attack rating is 10 or less:
+If the target is a mob and defense minus weapon skill is 10 or less:
     MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.1%
+    HitSuppression = 0%
 
 If the target is a mob below level 10:
     MissChance = NormalMissChance * (TargetLevel / 10)
@@ -96,10 +98,10 @@ Our testing so far agrees with Beaza's formulas for the data points we have, but
 ΔDefense/Skill|Glancing penalty|Miss chance|Hit cap
 :---:|:---:|:---:|:---:
 15|35% (~35.12)|8.0%|9.0%
-14|31%|7.8%|8.8%
-13|27% (~26.74%)|7.6%|8.6%
-12|23% (~22.72%)|7.4%|8.4%
-11|19%|7.2%|8.2%
+14|31%|7.8%|8.6%
+13|27% (~26.74%)|7.6%|8.2%
+12|23% (~22.72%)|7.4%|7.8%
+11|19%|7.2%|7.4%
 10|15% (~14.82%) |6.0%|6.0%
 9|11%|5.9%|5.9%
 8|7%|5.8%|5.8%
