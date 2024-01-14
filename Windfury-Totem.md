@@ -20,6 +20,7 @@ When WF procs it makes you cast a spell on yourself that has two effects:
 	- If 1.5 seconds pass without all charges being consumed the aura expires and is removed
 
 Some things to note:
+* Windfury Totem, Windfury Weapon, and Wild Strikes have an internal cooldown of 1.5 seconds. (Confirmed 12/01/2023 by Zirene)
 * The source of the proc, be it a normal melee swing or an instant attack, does **not** benefit from the bonus attack power because the damage of swings and spells is calculated on swing / on cast even though the application of said damage is delayed until the next batch processing tick.
 * A melee swing consumes a charge when it actually deals damage, i.e. when the SWING_DAMAGE_LANDED event occurs at the next batch processing tick and not when the swing timer runs (SWING_DAMAGE).
 * When a charge is consumed it is removed in the batch processing tick following the event that consumed it, meaning that when a melee swing consumes a charge it happens in two batch ticks; the first one applies the damage of the swing and registers the swing as having dealt damage; the next tick actually deducts the charge from the aura.
