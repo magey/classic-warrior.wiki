@@ -132,7 +132,7 @@ When you buff yourself the buff is applied instantly, however when you buff othe
 This log excerpt begins with Skit auto attacking the Scarlet Guardsman. Shortly after, Vannock decides to cast Battle Shout and as can be seen the buff is applied to him immediately. The next batch processing occurs at `15:25:35.515` where we can see several actions taking place: Skit's auto attack swing lands which causes the Scarlet Guardsman to die from the damage, and the Battle Shout cast by Vannock earlier is finally applied to the other party members.
 
 ## Illustration
-![batching_v3](https://user-images.githubusercontent.com/44882404/62432123-b12acd00-b736-11e9-98e3-16d601ba0e88.jpg)
+![batching](https://github.com/user-attachments/assets/5cc4d4ec-d2d1-4b87-80d4-ea5658f8b2ab)
 
 In this awesome infographic made by Beanna (right-click and open in new tab to see in full resolution) we see a Warrior swinging a 2.90 speed weapon and using various abilities. The sequence of events helps illustrate batching interactions as described in the section above:
 
