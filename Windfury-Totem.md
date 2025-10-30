@@ -51,7 +51,7 @@ At time `19:35:05.271` a normal melee swing (SWING_DAMAGE) occurred which proc'd
 In this particular example the uptime of the buff was 617ms; 216ms until the batch tick following the original swing, and then 401ms more until the tick that removes the charges.
 
 Refer to this handy infographic made by Beanna that demonstrates this scenario (right-click and open in new tab to see in full resolution):
-![](https://cdn.discordapp.com/attachments/575122757986156557/613110847891439799/batching_WF1.jpg)
+![batching_WF1](https://github.com/user-attachments/assets/dcfbfd57-b116-478e-a163-b832028e590d)
 
 ### Triggered by melee spell
 
@@ -80,11 +80,11 @@ At time `17:32:57.469` Bloodthirst was cast (SPELL_CAST_SUCCESS) and proc'd WF. 
 In this particular example the uptime of the buff was 1501ms; no additional swings occurred after the WF extra hit which means there was still 1 charge left in the aura so it stayed up until it expired 1.5s later.
 
 Refer to this handy infographic made by Beanna that demonstrates this scenario (right-click and open in new tab to see in full resolution):
-![](https://cdn.discordapp.com/attachments/593550771958710409/641046173511188500/batching_WF2_cropped.png)
+![batching_WF2](https://github.com/user-attachments/assets/46a3b8ae-e46d-4390-a1c9-f88ebe01a2e3)
 
 ### Triggered by melee spell while an on-next-swing attack is queued
 
 The details of this scenario are very similar to the one described above for general melee spells but instead of gaining an extra melee swing the queued attack (Heroic Strike or Cleave) is executed immediately if you have enough rage for it, and it does not consume a charge from the AP buff since it converts the melee swing into a spell cast. This means you can land an additional **two** normal melee swings in the duration of the buff that will benefit from the bonus AP.
 
 Refer to this handy infographic made by Beanna that demonstrates this scenario (right-click and open in new tab to see in full resolution):
-![](https://cdn.discordapp.com/attachments/593550771958710409/641977627288141835/batching_WF3_cropped.png)
+![batching_WF3](https://github.com/user-attachments/assets/eefa524f-6371-4f71-a823-54ce1d174227)
